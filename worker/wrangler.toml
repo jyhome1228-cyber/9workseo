@@ -1,0 +1,14 @@
+name = "nineworks-search-console-api"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ADMIN_ORIGIN = "https://jyhome1228-cyber.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nineworks-search-console"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[triggers]
+crons = ["0 18 * * *"]
