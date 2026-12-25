@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-25",
+    "period": null,
+    "keywords": [
+      {
+        "keyword": "폐의류 화학적 재활용 전문기업",
+        "web": "https://terracle.im/?page=service",
+        "question": "https://terracle.im/knowledge/textile-to-textile/",
+        "cited": null,
+        "google": null,
+        "naver": null,
+        "bing": null
+      },
+      {
+        "keyword": "폐섬유 화학적 재활용 전문기업",
+        "web": "https://terracle.im/index.html",
+        "question": "https://terracle.im/index.html",
+        "cited": null,
+        "google": null,
+        "naver": null,
+        "bing": null
+      },
+      {
+        "keyword": "폐PET 화학적 재활용 전문기업",
+        "web": "https://terracle.im/?page=service",
+        "question": false,
+        "cited": null,
+        "google": null,
+        "naver": null,
+        "bing": null
+      }
+    ],
+    "indexed": {
+      "google": null,
+      "naver": null,
+      "bing": null
+    }
+  }
+]
