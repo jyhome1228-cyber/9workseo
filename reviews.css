@@ -1,0 +1,12 @@
+.uxrow,.uxpics{display:grid;gap:10px;align-items:center}
+.uxrow{grid-template-columns:minmax(0,1fr) repeat(2,110px);padding:10px 0;border-bottom:1px solid #e7ebf1;font-size:13px;overflow-wrap:anywhere}
+.uxrow b:not(:first-child){text-align:center}
+.uxpics{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin:16px 0}
+.uxpics img{width:100%;display:block;border:1px solid #dee4ec;cursor:zoom-in}
+.uxpics.mobile img{max-width:275px;margin:auto}
+.uxpics p,.uxselect,.uxcheck p,.uxcheck code{font-size:13px;color:#46556c;margin:8px 0;overflow-wrap:anywhere}
+.uxpics p{text-align:center}
+.uxcheck{border-top:1px solid #e7ebf1;padding:16px 0;font-size:14px}
+.uxtabs{display:flex;gap:4px}
+.uxselect select{max-width:100%;padding:6px}
+@media(max-width:600px){.uxrow{grid-template-columns:minmax(0,1fr) repeat(2,79px);gap:4px}.uxrow .btn,.uxtabs .btn{padding:5px;font-size:12px;min-width:0}.uxpics.pc{grid-template-columns:1fr}.panel-title:has(.uxtabs){flex-wrap:wrap}}
