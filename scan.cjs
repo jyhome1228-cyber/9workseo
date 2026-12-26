@@ -3,8 +3,11 @@ require('./registry.js')
 function inspect(){
  const found={}
  function add(key,el,value){
+   const path=[el.parentElement?.parentElement,el.parentElement,el].filter(Boolean).map(x=>x.localName+"."+Array.from(x.classList).slice(0,2).join(".")).join(">")
+   const detail=key+" "+path+" "+value
    const row=found[key]??={count:0,samples:[]}
    row.count++
+   row.locations??=[];if(!row.locations.includes(detail)&&row.locations.length<40)row.locations.push(detail)
    if(row.samples.length<3) row.samples.push([el.localName,...Array.from(el.classList).slice(0,2)].join('.').slice(0,70)+' '+value)
  }
  const root=document.documentElement
@@ -45,7 +48,7 @@ async function run(){
     const issues=await page.evaluate(inspect)
     const pic=key+'-'+Date.now()+'.jpg'
     await page.screenshot({path:'ux/'+pic,quality:72,animations:'disabled',timeout:12000})
-    Object.assign(row,{issues,pic})
+    Object.assign(row,{issues,pic,host:new URL(page.url()).hostname})
    }catch(e){row.error=/^HTTP |^화면/.test(e.message)?e.message:e.message.match(/ERR_\w+/)?.[0]||'접속 또는 렌더링 실패'}
    finally{await ctx.close()}
    const rows=history[key]??=[]
@@ -54,6 +57,6 @@ async function run(){
    console.log(key,row.error||Object.keys(row.issues).length)
   }
  }
- try{await Promise.all(Array.from({length:4},worker));fs.writeFileSync(file,JSON.stringify(history,null,2))}finally{await browser.close()}
+ try{await Promise.all(Array.from({length:6},worker));fs.writeFileSync(file,JSON.stringify(history,null,2))}finally{await browser.close()}
 }
 run()
