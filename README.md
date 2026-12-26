@@ -39,3 +39,8 @@ NINEWORKS의 운영 웹사이트 통합 관리 도구입니다. GitHub Pages 정
 - 실서비스 배포 전 API 인증, rate limit, 오류 처리, 수집 동의, 개인정보 처리방침, 실제 데이터 테스트 및 계정 접근 제어를 검증해야 합니다.
 
 관리자 앱의 운영 도메인은 다른 공개 프로젝트와 origin을 공유하지 않는 별도 HTTPS 도메인을 권장합니다. Cloudflare ADMIN_ORIGIN도 해당 도메인으로 변경하세요.
+
+## 신규 도메인 SEO 배포 추적
+- 2026-12-26: 공개 13개 프로젝트의 290개 HTML 소스 검증 및 SEO/AEO/GEO 보강, 내부 운영 4개 noindex 확인.
+- `seo-rollout.js`에는 소스 수정 및 커밋 근거를 저장합니다. `seo-live.json`은 실제 대표 홈페이지, canonical, JSON-LD 및 robots/sitemap/llms 운영 응답의 별도 검증 기록입니다.
+- GitHub Actions Weekly live SEO rollout check가 월요일 08:25 KST 및 설정 변경 시 검사합니다. 검색엔진 소유권·색인·검색 노출·AI 인용은 이 검사 결과와 별개입니다.

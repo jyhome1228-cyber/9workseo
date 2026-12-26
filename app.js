@@ -48,6 +48,62 @@ const WORK={"aminternational.co.kr":{"updated":"2026-12-26","coverage":[["사이
 // Supplement missing projects only; never overwrite previous detailed records.
 for(const [id,entry] of Object.entries(globalThis.nwDomainWork||{}))if(!WORK[id])WORK[id]=entry;
 for(const [id,checks] of Object.entries(globalThis.nwDomainAudit||{}))if(siteBy(id))audit[id]={...checks,...(audit[id]||{})};
+// 2026-12-26 source rollout and independently refreshed operating-domain evidence.
+const seoRollout=globalThis.nwSeoRollout?.records||{};
+let seoLive={checkedAt:null,rows:{}};
+for(const [id,c] of Object.entries(seoRollout)){
+ const w=WORK[id];if(!w)continue;
+ const sourceTitle=c.restricted?'검색 노출 제외 정책 소스 확인':'SEO · AEO · GEO 저장소 정비';
+ const sourceDetail=c.restricted?(c.sha?'내부 페이지 noindex 및 robots 정책 반영':'기존 noindex 유지 확인'):`공개 HTML ${c.sourcePages}개 소스 검증 · 메타 수정 ${c.htmlChanged}개 · 신규/보완 JSON-LD ${c.schemaAdded}개 · canonical 수정 ${c.canonicalFixed}개 · llms.txt 기준선 반영`;
+ const additions=[['seo-rollout-source-20261226',c.restricted?'운영':'SEO/AEO/GEO',sourceTitle,'done',sourceDetail,c.sourceUrl],['seo-rollout-live-20261226',c.restricted?'운영':'배포','운영 도메인 실제 반영 확인','pending','최신 운영 도메인 검사 결과 대기',c.home]];
+ if(c.indexnow)additions.push(['seo-rollout-indexnow-20261226','SEO','IndexNow 24 URL 제출 확인','done',c.indexnow.status+' · 제출은 색인 보장 아님',c.indexnow.url]);
+ w.tasks=[...w.tasks.filter(t=>!additions.some(a=>a[0]===t[0])),...additions];
+ if(!w.restricted)w.coverage=[...w.coverage.filter(x=>x[0]!=='검증 공개 HTML'),['검증 공개 HTML',c.sourcePages,'저장소 실제 페이지 메타데이터 점검 · 디자인 본문 유지']];
+ w.events=[['2026-12-26',sourceDetail,c.sourceUrl],...(w.events||[])];
+ w.updated='2026-12-26';
+}
+function seoLiveStatus(id){return seoLive.rows?.[id]}
+function seoRolloutSummary(){
+ const all=Object.values(seoRollout);if(!all.length)return '';
+ const publicSites=all.filter(x=>!x.restricted),privateSites=all.filter(x=>x.restricted);
+ const done=publicSites.filter(x=>seoLiveStatus(x.domain)?.liveVerified).length,excluded=privateSites.filter(x=>seoLiveStatus(x.domain)?.excluded).length;
+ return panel('신규 운영 도메인 검색 최적화', '<div class="summary-grid">'+
+ '<div class="small-panel"><h3>공개 사이트 소스 정비</h3><strong>'+publicSites.length+' / '+publicSites.length+'</strong><p>기존 디자인 유지 · SEO/AEO/GEO</p></div>'+
+ '<div class="small-panel"><h3>실제 배포 검증</h3><strong>'+(seoLive.checkedAt?done:'—')+' / '+publicSites.length+'</strong><p>대표 HTML · robots · sitemap · llms.txt</p></div>'+
+ '<div class="small-panel"><h3>운영 전용 검색 제외</h3><strong>'+(seoLive.checkedAt?excluded:'—')+' / '+privateSites.length+'</strong><p>noindex 실제 응답 확인</p></div></div>', '',seoLive.checkedAt?'최종 검사 '+new Date(seoLive.checkedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' · 색인/노출/AI 인용과 별개':'운영 검사 결과를 불러오는 중');
+}
+function seoRolloutPanel(id){
+ const c=seoRollout[id];if(!c)return '';const v=seoLiveStatus(id);
+ const yes=(b)=>tag(b?'확인':'미확인',b?'ok':'warn');
+ const line=(name,value)=>'<tr><td>'+esc(name)+'</td><td>'+value+'</td></tr>';
+ const sourceLine=line('저장소',workLink(c.sourceUrl,c.sha?c.sha.slice(0,7)+' 커밋':'기존 정책 소스'));
+ const statusLine=line('실제 운영 도메인',v?tag(v.liveVerified?'검증 확인':'반영 대기 / 확인 필요',v.liveVerified?'ok':'warn'):'검사 대기');
+ const httpLine=line('대표 HTML',v?.homeStatus?esc('HTTP '+v.homeStatus):'미확인');
+ let body=sourceLine+statusLine+httpLine;
+ if(c.restricted){body+=line('noindex 정책',v?yes(v.excluded):'미확인')}
+ else{
+ body+=line('소스 검증 범위',esc(c.sourcePages+' 페이지'));
+ if(c.fullCheck)body+=line('전체 URL 실서버 기준 검사',esc(c.fullCheck.http200+'/'+c.fullCheck.total+' HTTP 200 · '+c.fullCheck.seoPass+'/'+c.fullCheck.total+' 기본 SEO 통과 (12/26)'));
+ body+=line('대표 canonical',v?yes(v.canonical===c.expectedCanonical):'미확인');
+ body+=line('홈 JSON-LD',v?esc(v.schema+'개 유효 블록'):'미확인');
+ body+=line('robots.txt',v?yes(v.robotsOK)+' '+esc('HTTP '+(v.robotsFile??'—')):'미확인');
+ body+=line('sitemap.xml',v?yes(v.sitemapOK)+' '+esc(v.sitemapCount+'개 URL'):'미확인');
+ body+=line('llms.txt 신규 배포',v?yes(v.rolloutMarker)+' '+esc('HTTP '+(v.llmsFile??'—')):'미확인');
+ body+=line('네이버 · Google · Bing 인증 태그',v?esc(['naver-site-verification','google-site-verification','msvalidate.01'].map(k=>v.verification?.[k]?'있음':'미발견').join(' · ')):'미확인');
+ if(c.indexnow)body+=line('IndexNow',workLink(c.indexnow.url,c.indexnow.status+' · '+c.indexnow.count+'개 URL 접수'));
+ }
+ return panel('2026-12-26 SEO · AEO · GEO 배포 확인','<div class="table-wrap"><table><tbody>'+body+'</tbody></table></div>'+(c.note?'<p class="note">'+esc(c.note)+'</p>':''),'',seoLive.checkedAt?'운영 응답 검사: '+new Date(seoLive.checkedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' · 실제 검색 색인/순위/AI 인용 별도':'운영 검사 대기');
+}
+async function loadSeoLive(){
+ try{const response=await fetch('seo-live.json',{cache:'no-store'});if(!response.ok)return;const value=await response.json();if(!value?.rows||!value.checkedAt)return;seoLive=value;
+ for(const [id,c] of Object.entries(seoRollout)){const w=WORK[id],v=seoLiveStatus(id);if(!w||!v)continue;
+ const t=w.tasks.find(x=>x[0]==='seo-rollout-live-20261226');if(t){t[3]=v.liveVerified?'done':'pending';t[4]=v.liveVerified?(c.restricted?'운영 HTML noindex 확인':'운영 대표 HTML 및 robots/sitemap/llms 신규 배포 확인'):'운영 도메인 신규 파일 반영 미확인 또는 검사 오류'}
+ if(!c.restricted&&v.sitemapOK){let count=w.coverage.find(x=>x[0]==='사이트맵 URL');if(count){count[1]=v.sitemapCount;count[2]='운영 sitemap.xml 실제 loc 수 · 색인 수 아님'}}
+ }
+ render();
+ }catch{}
+}
+
 const terracleAudit={title:'페이지별 제목 반영',description:'페이지별 메타 설명 반영',canonical:'대표 URL 설정',robots:'공개 robots.txt 배포',sitemap:'66 URL 운영 사이트맵 확인 · IndexNow HTTP 200',schema:'JSON-LD 및 FAQPage 반영',faq:'기술 페이지 FAQ 콘텐츠 반영',llms:'llms.txt 배포',ai:'OAI-SearchBot 접근 정책 반영'};if(siteBy('terracle.im')){const prior=audit['terracle.im']||{};audit['terracle.im']={...Object.fromEntries(Object.entries(terracleAudit).map(([key,detail])=>[key,{status:'pass',detail:'작업 기록 · 2026-12-23 · '+detail}])),...prior};}
 const s2hAudit={robots:'저장소 robots.txt · 관리자/백엔드 제외',sitemap:'저장소 사이트맵 132 URL 및 사용자 제출 확인',schema:'FAQPage JSON-LD 23개 질문 확인',faq:'공개 FAQ 23개 저장소 확인',llms:'llms.txt 공식 서비스 및 출처 안내 확인'};if(siteBy('s2hcorp.com')){const prior=audit['s2hcorp.com']||{};audit['s2hcorp.com']={...Object.fromEntries(Object.entries(s2hAudit).map(([key,detail])=>[key,{status:'pass',detail:'작업 기록 · 2026-12-21 · '+detail}])),...prior};}
 const verifiedAudits={"s2hcorp.com":{"title":"주요 11개 HTML 페이지별 title 확인","description":"주요 11개 HTML 페이지별 meta description 확인","canonical":"주요 11개 HTML 페이지별 canonical 일치 확인","ai":"robots.txt 와일드카드 허용 · OAI-SearchBot 별도 차단 없음","sources":"공식 회사·상품·문의 및 외부 판매 링크 코드 확인 · 독립 외부 근거 미검증"},"pipeghost.co.kr":{"title":"사이트맵 127개 HTML 제목 검증","description":"사이트맵 22개 HTML 페이지 description 검증","canonical":"사이트맵 22개 HTML 페이지 canonical 검증","robots":"지역 30개 색인 허용","sitemap":"사이트맵 127개 URL 확인","schema":"15페이지 FAQPage 38문답 및 Article 7개 JSON-LD 검증","faq":"실제 공개 문답 기반 38개 구조화 질문 확인","llms":"공식 사이트 안내 및 링크 파일 저장소 반영","ai":"robots.txt 와일드카드 허용 · AI 검색 봇 별도 차단 없음","sources":"공개 가이드의 공식 기관 참고 링크 확인 · 외부 원문 접근 및 적합성 미검증"},"ptglaw.co.kr":{"title":"59개 유효 페이지 title 저장소 확인","description":"59개 페이지 description 저장소 확인","canonical":"59개 sitemap URL과 canonical 확인","robots":"robots.txt 관리자 제외","sitemap":"59개 정규 URL 운영 XML 확인 · IndexNow HTTP 200","schema":"기존 59개 JSON-LD + 신규 12개 파싱 확인","faq":"12개 핵심 페이지 47개 FAQ 저장소 반영 · 신규 4개 운영 FAQ 확인","llms":"4대 업무 가이드 및 기존 구성원·출처 안내 추가","ai":"OAI-SearchBot 및 검색 크롤러 허용 확인","sources":"국가법령정보센터·국세청·인터넷등기소·KIPRIS 공식 경로 확인 · 원문/개별 법률 검토 별도"},"tp1977.com":{"title":"23개 검색 제목 확인","description":"23개 설명 확인","canonical":"23개 정규 URL canonical 일치","robots":"관리자만 검색 제외","sitemap":"23개 URL 운영 사이트맵 확인","schema":"42개 카탈로그 목록 및 FAQPage·BreadcrumbList","faq":"8개 운영 FAQ 페이지 확인 · 19개 문답","llms":"운영 llms.txt 확인","ai":"robots.txt 와일드카드 허용","sources":"공식 카탈로그·기업 정보 기준, 거래조건 및 인증 유효성 별도 확인"},"terrasave.co.kr":{"title":"52개 정규 주소 제목 저장소 확인","description":"52개 정규 주소 설명 확인","canonical":"52개 주소 canonical 일치 검사","robots":"기존 관리자 제외 및 OAI-SearchBot 허용","sitemap":"전체 52개 및 중국어 26개 운영 사이트맵 확인","schema":"FAQPage 및 WebPage·BreadcrumbList 신규 파싱","faq":"44개 페이지 92개 문답 · 신규 36개 운영 접근 확인","llms":"운영 llms.txt 확인","ai":"OAI-SearchBot 허용","sources":"기존 품목 가이드 및 공식 제품 자료 기반 · 시험 원문·효과 검증은 별도"}};for(const [id,details] of Object.entries(verifiedAudits)){if(!siteBy(id))continue;const old=audit[id]||{};audit[id]={...old};for(const [key,detail] of Object.entries(details)){if(!old[key]||old[key].status==='pending'){audit[id][key]={status:'pass',detail:'저장소 점검 · 2026-12-21 · '+detail};}}}
@@ -58,7 +114,7 @@ const workLink=(url,label)=>'<a class="text-btn" href="'+esc(url)+'" target="_bl
 const workDone=(site,t)=>workState[site]?.[t[0]]??(t[3]==='done');
 const engineOK=status=>['제출 완료','등록 완료','전송 성공'].includes(status);
 function projectCards(){if(!sites.length)return empty('등록된 웹사이트가 없습니다.','웹사이트를 등록해 프로젝트를 관리하세요.');return '<div class="project-grid">'+sites.map(s=>{const w=WORK[s.id],total=w?.tasks.length||0,done=w?w.tasks.filter(t=>workDone(s.id,t)).length:0,pct=total?Math.round(done/total*100):0,phase=restrictedSite(s.id)?'운영 관리 · 검색 제외':!w?'작업 대기':done===total?'작업 완료':'작업 진행 중',stateClass=!w?'waiting':done===total?'complete':'working',st=siteStat(s.id),siteMap=w?.coverage.find(x=>x[0]==='사이트맵 URL')?.[1],engine=(name)=>w?.engines.find(e=>e[0]===name),engines=restrictedSite(s.id)?'<span class="project-engine">검색 최적화 제외</span>':['네이버','Google','Bing'].map(name=>{const e=engine(name);return '<span class="project-engine '+(e&&engineOK(e[1])?'yes':'')+'" title="'+esc(e?e[1]:'미기록')+'"><i></i>'+esc(name)+'</span>'}).join('');return '<button type="button" class="project-card" data-work="'+esc(s.id)+'" aria-label="'+esc(s.name)+' 작업 대시보드 열기"><span class="project-top"><span class="project-state '+stateClass+'"><i></i>'+phase+'</span><span class="project-chevron" aria-hidden="true">›</span></span><span class="project-name">'+esc(s.name)+'</span><span class="project-domain">'+esc(s.id)+'</span><span class="project-progress-label"><span>작업 진행률</span><strong>'+ (total?pct+'%':'—')+'</strong></span><span class="project-progress" role="presentation"><span style="width:'+pct+'%"></span></span><span class="project-metrics"><span><small>완료 작업</small><strong>'+ (total?done+'<span class="metric-total">/'+total+'</span>':'—')+'</strong></span><span><small>사이트맵 URL</small><strong>'+fmt(siteMap??null)+'</strong></span></span><span class="project-engines" aria-label="검색엔진 등록 상태">'+engines+'</span><span class="project-footer"><span>'+ (w?esc(w.updated)+' 업데이트':'작업 기록 없음')+'</span><span>상세 보기 <span aria-hidden="true">›</span></span></span></button>'}).join('')+'</div>'}
-function workPreview(){return '<section class="projects-section"><div class="projects-heading"><div><h2>프로젝트 현황 <span>'+sites.length+'</span></h2><p>'+sites.filter(s=>WORK[s.id]).length+'개 프로젝트 작업 기록 · 검색엔진 등록 및 진행률</p></div><button class="btn secondary" data-view="sites">웹사이트 관리</button></div>'+projectCards()+'</section>'}
+function workPreview(){return seoRolloutSummary()+'<section class="projects-section"><div class="projects-heading"><div><h2>프로젝트 현황 <span>'+sites.length+'</span></h2><p>'+sites.filter(s=>WORK[s.id]).length+'개 프로젝트 작업 기록 · 검색엔진 등록 및 진행률</p></div><button class="btn secondary" data-view="sites">웹사이트 관리</button></div>'+projectCards()+'</section>'}
 
 function geoWeekly(g){
 if(!g.weekly?.length)return '';
@@ -105,6 +161,7 @@ b+='<h3>'+esc(w.date)+' · AI 인용률 '+(n?hits+'/'+n+' ('+Math.round(hits*100
 return panel('테라클 한국어 검색 및 인용 추이',b)}
 fetch('terracle-weekly.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{tcRows=a}).catch(()=>{tcRows=[]}).finally(()=>{if(view==='work'&&workSite==='terracle.im')render()});
 function workPage(){const w=WORK[workSite],s=siteBy(workSite);if(!s)return heading('프로젝트 작업 관리','사이트를 선택하여 검색 등록, 작업 이력 및 후속 작업을 확인합니다.','<button class="btn primary" data-add>웹사이트 등록</button>')+workPreview();let out='<div class="project-detail-nav"><button class="btn secondary" data-work-back>‹ 전체 프로젝트</button>'+workLink(s.url,'홈페이지 열기')+'</div>'+heading(s.name,s.id+' · 프로젝트 작업 현황','<button class="btn secondary" id="work-export" '+(!w?'disabled':'')+'>작업 기록 내보내기</button>');if(!w)return out+panel('작업 데이터',empty('아직 기록된 작업이 없습니다.','이 프로젝트의 확인된 작업 이력을 추가하면 여기에 표시됩니다.'),'<button class="btn secondary" data-audit="'+esc(s.id)+'">검색 최적화 점검</button>');
+out+=seoRolloutPanel(workSite);
 const done=w.tasks.filter(t=>workDone(workSite,t)).length;
 if(w.restricted)return out+panel('운영 전용 · 검색 최적화 제외',empty('비공개 운영 또는 noindex 유지','검색엔진 제출, AI 검색 노출 유도 및 주간 공개 화면 캡처는 수행하지 않습니다.'))+'<div class="kpis">'+kpi('완료 작업',done,w.tasks.length+'개 중')+kpi(...w.coverage[0])+kpi(...w.coverage[1])+'</div>'+panel('운영 관리 체크리스트',w.tasks.map(t=>'<div class="checkrow"><div><strong>'+esc(t[2])+'</strong><small>'+esc(t[4]||'')+'</small></div><label>'+tag(workDone(workSite,t)?'완료':'대기',workDone(workSite,t)?'ok':'warn')+' <input type="checkbox" data-work-check="'+esc(t[0])+'" '+(workDone(workSite,t)?'checked':'')+' aria-label="'+esc(t[2])+' 완료"></label></div>').join(''))+panel('검증 및 관리 링크','<div class="actions">'+w.links.map(l=>workLink(l[1],l[0])).join('')+'</div>');
 out+='<div class="kpis">'+kpi('완료 작업',done,w.tasks.length+'개 중 · 수동 관리')+kpi('남은 작업',w.tasks.length-done,'실제 성과 검증 포함')+kpi(...w.coverage[0])+kpi(...w.coverage[1])+'</div>';
@@ -153,5 +210,5 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
 document.addEventListener('input',e=>{if(e.target.id==='search'){filter=e.target.value;$('#site-table').innerHTML=siteTable(sites.filter(s=>(s.name+' '+s.url).toLowerCase().includes(filter.toLowerCase())),true)}});
 document.addEventListener('change',e=>{if(e.target.id==='work-site'){workSite=e.target.value;workFilter='all';render()}else if(e.target.id==='work-filter'){workFilter=e.target.value;render()}else if(e.target.dataset.workCheck){workState[workSite]={...workState[workSite],[e.target.dataset.workCheck]:e.target.checked};write('workState',workState);render()}else if(e.target.id==='audit-site'){selected=e.target.value;render()}else if(e.target.dataset.check){const key=e.target.dataset.check;audit[selected]={...audit[selected],[key]:{status:e.target.checked?'pass':'pending',detail:'수동 확인 · '+now()}};write('audit',audit);render()}});
 document.addEventListener('submit',async e=>{if(e.target.id==='geo-form'){e.preventDefault();const fd=new FormData(e.target),evidence=String(fd.get('evidence')||'').trim();if(evidence&&!/^https?:\/\//i.test(evidence)){toast('HTTP 또는 HTTPS 근거 URL을 입력하세요.');return}if(fd.get('cite')==='yes'&&!evidence){toast('공식 인용 근거 URL을 입력하세요.');return}const row={date:new Date().toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}),query:String(fd.get('query')),platform:String(fd.get('platform')),mention:String(fd.get('mention')),cite:String(fd.get('cite')),peers:String(fd.get('peers')).trim(),evidence,note:String(fd.get('note')).trim()};const key='geoLogs:'+workSite;write(key,[row,...read(key,[])]);render();toast('AI 답변 기록을 저장했습니다.');return}if(e.target.id==='site-form')saveSite(e);if(e.target.id==='config-form'){e.preventDefault();try{const fd=new FormData(e.target);cfg={url:normalize(fd.get('url'))};token=String(fd.get('token')).trim();write('config',cfg);sessionStorage.setItem('nwsc:token',token);await refresh();if(connected())toast('수집 API 연결 완료')}catch(err){toast(err.message)}}});
-const wb=document.createElement('button');wb.dataset.view='work';wb.textContent='프로젝트 작업 관리';$('#nav').insertBefore(wb,$('#nav [data-view="reports"]'));window.addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(labels[v]&&view!==v){view=v;render()}});if(location.hash==='#terracle'){workSite='terracle.im';location.hash='work'}if(location.hash==='#pipeghost'){workSite='pipeghost.co.kr';location.hash='work'}view=labels[location.hash.slice(1)]?location.hash.slice(1):'dashboard';render();if(isConfigured())refresh();
+const wb=document.createElement('button');wb.dataset.view='work';wb.textContent='프로젝트 작업 관리';$('#nav').insertBefore(wb,$('#nav [data-view="reports"]'));window.addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(labels[v]&&view!==v){view=v;render()}});if(location.hash==='#terracle'){workSite='terracle.im';location.hash='work'}if(location.hash==='#pipeghost'){workSite='pipeghost.co.kr';location.hash='work'}view=labels[location.hash.slice(1)]?location.hash.slice(1):'dashboard';render();if(isConfigured())refresh();loadSeoLive();
 })();
