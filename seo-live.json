@@ -1,28 +1,21 @@
 {
-  "checkedAt": "2026-12-26T12:21:37.667Z",
+  "checkedAt": "2026-12-26T12:23:03.495Z",
   "rows": {
-    "bdlab.me": {
+    "9workscrm.cloud": {
       "homeStatus": 200,
-      "title": "BDLab | 브랜딩 디자인 연구소 · Branding Design Lab",
-      "canonical": "https://bdlab.me/",
+      "title": "NINEWORKS CRM",
+      "canonical": "https://9workscrm.cloud/",
       "description": true,
-      "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large",
+      "schema": 0,
+      "robotsMeta": "noindex,nofollow,noarchive,nosnippet",
       "verification": {
         "naver-site-verification": false,
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 21,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
+      "restricted": true,
+      "error": null,
+      "excluded": true,
       "liveVerified": true
     },
     "aesost.com": {
@@ -37,6 +30,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -45,56 +40,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
-      "liveVerified": true
-    },
-    "9workscrm.cloud": {
-      "homeStatus": 200,
-      "title": "NINEWORKS CRM",
-      "canonical": "https://9workscrm.cloud/",
-      "description": true,
-      "schema": 0,
-      "robotsMeta": "noindex,nofollow,noarchive,nosnippet",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": null,
-      "robotsOK": false,
-      "sitemapFile": null,
-      "sitemapOK": false,
-      "sitemapCount": 0,
-      "llmsFile": null,
-      "llmsOK": false,
-      "rolloutMarker": false,
-      "restricted": true,
-      "excluded": true,
-      "liveVerified": true
-    },
-    "sostlabs.com": {
-      "homeStatus": 200,
-      "title": "웹사이트 제작 50만원부터 | SOST LABS",
-      "canonical": "https://sostlabs.com/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
-      "verification": {
-        "naver-site-verification": true,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 16,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": true
     },
     "jncostech.com": {
@@ -109,6 +54,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -117,8 +64,54 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "bdlab.me": {
+      "homeStatus": 200,
+      "title": "BDLab | 브랜딩 디자인 연구소 · Branding Design Lab",
+      "canonical": "https://bdlab.me/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
       "restricted": false,
-      "excluded": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 21,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "sostlabs.com": {
+      "homeStatus": 200,
+      "title": "웹사이트 제작 50만원부터 | SOST LABS",
+      "canonical": "https://sostlabs.com/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+      "verification": {
+        "naver-site-verification": true,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 16,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
       "liveVerified": true
     },
     "parkjaeyoung.me": {
@@ -133,6 +126,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -141,8 +136,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": true
     },
     "jungwoljae.com": {
@@ -157,6 +150,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -165,80 +160,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
-      "liveVerified": true
-    },
-    "myvbrand.com": {
-      "homeStatus": 200,
-      "title": "마이브이 MYV | 가치소비 플랫폼 · 브이슈머 · 브이포인트",
-      "canonical": "https://myvbrand.com/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 48,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
-      "liveVerified": true
-    },
-    "kaisuncell.com": {
-      "homeStatus": 200,
-      "title": "카이선셀 KAISUNCELL | Ncs-CLRX 바이오 소재·전문 케어",
-      "canonical": "https://kaisuncell.com/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 54,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
-      "liveVerified": true
-    },
-    "clrx.co.kr": {
-      "homeStatus": 200,
-      "title": "CLRX | 사이언스 기반 두피·피부 케어",
-      "canonical": "https://clrx.co.kr/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "index, follow, max-image-preview:large",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 24,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": true
     },
     "s2hcompany.co.kr": {
@@ -253,16 +174,81 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "robotsFile": null,
-      "robotsOK": false,
-      "sitemapFile": null,
-      "sitemapOK": false,
-      "sitemapCount": 0,
-      "llmsFile": null,
-      "llmsOK": false,
-      "rolloutMarker": false,
       "restricted": true,
+      "error": null,
       "excluded": true,
+      "liveVerified": true
+    },
+    "kaisuncell.com": {
+      "homeStatus": 200,
+      "title": "카이선셀 KAISUNCELL | Ncs-CLRX 바이오 소재·전문 케어",
+      "canonical": "https://kaisuncell.com/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 54,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "clrx.co.kr": {
+      "homeStatus": 200,
+      "title": "CLRX | 사이언스 기반 두피·피부 케어",
+      "canonical": "https://clrx.co.kr/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index, follow, max-image-preview:large",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 24,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "myvbrand.com": {
+      "homeStatus": 200,
+      "title": "마이브이 MYV | 가치소비 플랫폼 · 브이슈머 · 브이포인트",
+      "canonical": "https://myvbrand.com/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 48,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
       "liveVerified": true
     },
     "cfinder.co.kr": {
@@ -277,6 +263,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -285,32 +273,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
-      "liveVerified": true
-    },
-    "ninestock.cloud": {
-      "homeStatus": 200,
-      "title": "나인스톡 Ninestock | 무료 모의투자·주식 시뮬레이션 게임",
-      "canonical": "https://ninestock.cloud/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 1,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": true
     },
     "gangmisister.com": {
@@ -325,15 +287,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "robotsFile": null,
-      "robotsOK": false,
-      "sitemapFile": null,
-      "sitemapOK": false,
-      "sitemapCount": 0,
-      "llmsFile": null,
-      "llmsOK": false,
-      "rolloutMarker": false,
       "restricted": true,
+      "error": null,
       "excluded": true,
       "liveVerified": true
     },
@@ -349,16 +304,33 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "robotsFile": null,
-      "robotsOK": false,
-      "sitemapFile": null,
-      "sitemapOK": false,
-      "sitemapCount": 0,
-      "llmsFile": null,
-      "llmsOK": false,
-      "rolloutMarker": false,
       "restricted": true,
+      "error": null,
       "excluded": true,
+      "liveVerified": true
+    },
+    "ninestock.cloud": {
+      "homeStatus": 200,
+      "title": "나인스톡 Ninestock | 무료 모의투자·주식 시뮬레이션 게임",
+      "canonical": "https://ninestock.cloud/",
+      "description": true,
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 1,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
       "liveVerified": true
     },
     "forzaeleven.com": {
@@ -373,6 +345,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 200,
       "robotsOK": true,
       "sitemapFile": 200,
@@ -381,8 +355,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": true
     },
     "www.privionlidar.com": {
@@ -397,6 +369,8 @@
         "google-site-verification": false,
         "msvalidate.01": false
       },
+      "restricted": false,
+      "error": null,
       "robotsFile": 404,
       "robotsOK": false,
       "sitemapFile": 404,
@@ -405,8 +379,6 @@
       "llmsFile": 404,
       "llmsOK": false,
       "rolloutMarker": false,
-      "restricted": false,
-      "excluded": false,
       "liveVerified": false
     }
   }
