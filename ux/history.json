@@ -1,6 +1,29 @@
 {
   "terracle.im-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a 353×21",
+            "a 353×21",
+            "a 353×21"
+          ],
+          "locations": [
+            "touch ul.>li.>a. 353×21"
+          ]
+        }
+      },
+      "pic": "terracle.im-mobile-1798253638767.jpg",
+      "host": "terracle.im"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -64,6 +87,29 @@
   ],
   "terracle.im-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a 338×21",
+            "a 338×21",
+            "a 338×21"
+          ],
+          "locations": [
+            "touch ul.>li.>a. 338×21"
+          ]
+        }
+      },
+      "pic": "terracle.im-pc-1798253638791.jpg",
+      "host": "terracle.im"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -123,6 +169,27 @@
     }
   ],
   "9works.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1425
+      ],
+      "issues": {
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ],
+          "locations": [
+            "clip body.nw-home-page>main.>h1. 168px"
+          ]
+        }
+      },
+      "pic": "9works.kr-pc-1798253638776.jpg",
+      "host": "9works.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -196,6 +263,27 @@
   ],
   "9works.kr-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ],
+          "locations": [
+            "clip body.nw-home-page>main.>h1. 168px"
+          ]
+        }
+      },
+      "pic": "9works.kr-mobile-1798253638597.jpg",
+      "host": "9works.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -247,6 +335,17 @@
     }
   ],
   "s2hcorp.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "s2hcorp.com-mobile-1798253638448.jpg",
+      "host": "s2hcorp.com"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -300,6 +399,17 @@
   ],
   "s2hcorp.com-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "s2hcorp.com-pc-1798253638419.jpg",
+      "host": "s2hcorp.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -351,6 +461,17 @@
     }
   ],
   "terrasave.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "terrasave.co.kr-mobile-1798253644319.jpg",
+      "host": "terrasave.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -409,6 +530,17 @@
     }
   ],
   "terrasave.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "terrasave.co.kr-pc-1798253644421.jpg",
+      "host": "terrasave.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -471,6 +603,39 @@
     }
   ],
   "bramer.cloud-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 20,
+          "samples": [
+            "button.active 11px",
+            "button 11px",
+            "button.bramer-site-start 11px"
+          ],
+          "locations": [
+            "font div.bramer-site-actions>div.bramer-language-switch>button.active 11px",
+            "font div.bramer-site-actions>div.bramer-language-switch>button. 11px",
+            "font div.bramer-site-header-inner>div.bramer-site-actions>button.bramer-site-start 11px",
+            "font section.bramer-home-hero>div.bramer-home-hero-content.bramer-will-reveal>p.bramer-home-overline 11px",
+            "font section.bramer-home-hero>div.bramer-home-hero-content.bramer-will-reveal>button.bramer-hero-tech-link 12px",
+            "font div.bramer-help-grid>article.>p. 12px",
+            "font div.bramer-help-grid>article.>a. 12px",
+            "font div.bramer-help-grid>article.>button.bramer-help-link-button 12px",
+            "font div.bramer-help-inner>section.bramer-tech-section.bramer-tech-editorial>button.bramer-tech-open-docs 12px",
+            "font div.bramer-footer-columns.bramer-footer-curated>div.bramer-footer-col>a. 12px",
+            "font div.bramer-footer-columns.bramer-footer-curated>div.bramer-footer-col>button.bramer-footer-link-button 12px"
+          ]
+        }
+      },
+      "pic": "bramer.cloud-mobile-1798253644577.jpg",
+      "host": "bramer.cloud"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -539,6 +704,37 @@
     }
   ],
   "bramer.cloud-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 18,
+          "samples": [
+            "button.active 12px",
+            "button 12px",
+            "button.bramer-hero-tech-link 12px"
+          ],
+          "locations": [
+            "font div.bramer-site-actions>div.bramer-language-switch>button.active 12px",
+            "font div.bramer-site-actions>div.bramer-language-switch>button. 12px",
+            "font section.bramer-home-hero>div.bramer-home-hero-content.bramer-will-reveal>button.bramer-hero-tech-link 12px",
+            "font div.bramer-help-grid>article.>p. 12px",
+            "font div.bramer-help-grid>article.>a. 12px",
+            "font div.bramer-help-grid>article.>button.bramer-help-link-button 12px",
+            "font div.bramer-help-inner>section.bramer-tech-section.bramer-tech-editorial>button.bramer-tech-open-docs 12px",
+            "font div.bramer-footer-columns.bramer-footer-curated>div.bramer-footer-col>a. 12px",
+            "font div.bramer-footer-columns.bramer-footer-curated>div.bramer-footer-col>button.bramer-footer-link-button 12px"
+          ]
+        }
+      },
+      "pic": "bramer.cloud-pc-1798253644618.jpg",
+      "host": "bramer.cloud"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -616,6 +812,31 @@
   ],
   "orientive.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 3,
+          "samples": [
+            "button.orv-quick-action.orv-quick-action--chat 11px",
+            "a.orv-quick-action 11px",
+            "a.orv-quick-action.orv-quick-action--inquiry 11px"
+          ],
+          "locations": [
+            "font body.orv-home.orv-quick-rail>nav.>button.orv-quick-action.orv-quick-action--chat 11px",
+            "font body.orv-home.orv-quick-rail>nav.>a.orv-quick-action 11px",
+            "font body.orv-home.orv-quick-rail>nav.>a.orv-quick-action.orv-quick-action--inquiry 11px"
+          ]
+        }
+      },
+      "pic": "orientive.co.kr-mobile-1798253645373.jpg",
+      "host": "orientive.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -677,6 +898,17 @@
   ],
   "orientive.co.kr-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "orientive.co.kr-pc-1798253645381.jpg",
+      "host": "orientive.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -717,6 +949,17 @@
     }
   ],
   "lumieltech.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "lumieltech.com-mobile-1798253650146.jpg",
+      "host": "lumieltech.com"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -772,6 +1015,17 @@
   ],
   "lumieltech.com-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "lumieltech.com-pc-1798253650138.jpg",
+      "host": "lumieltech.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -822,6 +1076,31 @@
     }
   ],
   "elevos.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 7,
+          "samples": [
+            "p.eyebrow 11px",
+            "a 12px",
+            "a 12px"
+          ],
+          "locations": [
+            "font article.beta-gift-new>div.>p.eyebrow 11px",
+            "font article.>div.>a. 12px",
+            "font section.seo-game-guide223>div.wrap>p.eyebrow 11px"
+          ]
+        }
+      },
+      "pic": "elevos.co.kr-mobile-1798253651323.jpg",
+      "host": "elevos.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -905,6 +1184,31 @@
   ],
   "elevos.co.kr-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 7,
+          "samples": [
+            "p.eyebrow 11px",
+            "a 12px",
+            "a 12px"
+          ],
+          "locations": [
+            "font article.beta-gift-new>div.>p.eyebrow 11px",
+            "font article.>div.>a. 12px",
+            "font section.seo-game-guide223>div.wrap>p.eyebrow 11px"
+          ]
+        }
+      },
+      "pic": "elevos.co.kr-pc-1798253651328.jpg",
+      "host": "elevos.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -985,6 +1289,27 @@
   ],
   "dyumi.site-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "p 12px"
+          ],
+          "locations": [
+            "font div.wrap>div.>p. 12px"
+          ]
+        }
+      },
+      "pic": "dyumi.site-mobile-1798253651578.jpg",
+      "host": "dyumi.site"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1043,6 +1368,17 @@
   ],
   "dyumi.site-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "dyumi.site-pc-1798253651570.jpg",
+      "host": "dyumi.site"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -1100,6 +1436,17 @@
   ],
   "pipeghost.co.kr-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "pipeghost.co.kr-pc-1798253656069.jpg",
+      "host": "pipeghost.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1130,6 +1477,17 @@
   ],
   "pipeghost.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "pipeghost.co.kr-mobile-1798253656056.jpg",
+      "host": "pipeghost.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1159,6 +1517,35 @@
     }
   ],
   "ptglaw.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 11,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "p 12px"
+          ],
+          "locations": [
+            "font div.>dd.>a. 12px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__address>p. 12px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__legal>p. 12px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__legal>a. 12px",
+            "font body.ptg-home-page.ptg-global-ui>nav.ptg-consult-dock>a.ptg-dock-desktop 12px",
+            "font body.ptg-home-page.ptg-global-ui>nav.ptg-consult-dock>a. 12px",
+            "font body.ptg-home-page.ptg-global-ui>nav.ptg-consult-dock>a.ptg-dock-consult 12px"
+          ]
+        }
+      },
+      "pic": "ptglaw.co.kr-pc-1798253657484.jpg",
+      "host": "ptglaw.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -1230,6 +1617,33 @@
   ],
   "ptglaw.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 16,
+          "samples": [
+            "button.ptg-site-header__menu 0px",
+            "a 12.5px",
+            "a 12.5px"
+          ],
+          "locations": [
+            "font header.ptg-site-header>div.ptg-site-header__inner>button.ptg-site-header__menu 0px",
+            "font div.ptg-site-footer__top>nav.ptg-site-footer__menu>a. 12.5px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__address>p. 12px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__legal>p. 12px",
+            "font div.ptg-site-footer__office>div.ptg-site-footer__legal>a. 12px"
+          ]
+        }
+      },
+      "pic": "ptglaw.co.kr-mobile-1798253657333.jpg",
+      "host": "ptglaw.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1294,6 +1708,17 @@
   ],
   "tp1977.com-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "tp1977.com-mobile-1798253657555.jpg",
+      "host": "tp1977.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -1353,6 +1778,17 @@
     }
   ],
   "tp1977.com-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "tp1977.com-pc-1798253657558.jpg",
+      "host": "tp1977.com"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -1419,6 +1855,30 @@
     }
   ],
   "finebpkg.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "clip": {
+          "count": 4,
+          "samples": [
+            "a.home-feature-card 98px",
+            "a.home-feature-card 85px",
+            "a.home-feature-card 98px"
+          ],
+          "locations": [
+            "clip div.container>div.home-feature-grid>a.home-feature-card 98px",
+            "clip div.container>div.home-feature-grid>a.home-feature-card 85px"
+          ]
+        }
+      },
+      "pic": "finebpkg.com-mobile-1798253661774.jpg",
+      "host": "finebpkg.com"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -1500,6 +1960,17 @@
   ],
   "finebpkg.com-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "finebpkg.com-pc-1798253661783.jpg",
+      "host": "finebpkg.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -1565,6 +2036,35 @@
   ],
   "recelleclore.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 11,
+          "samples": [
+            "p.rc-kicker 12px",
+            "p.rc-kicker 12px",
+            "p.site-footer-tagline 12px"
+          ],
+          "locations": [
+            "font section.rc-hero>div.rc-container.rc-hero-content>p.rc-kicker 12px",
+            "font div.rc-section-head.motion-reveal>div.>p.rc-kicker 12px",
+            "font div.site-footer-top>div.site-footer-identity>p.site-footer-tagline 12px",
+            "font div.site-footer-top>div.site-footer-company>p. 12px",
+            "font div.site-footer-top>div.site-footer-company>p.site-footer-address 12px",
+            "font div.site-footer-top>div.site-footer-contact>p. 12px",
+            "font div.site-shell>div.site-legal>p. 9px"
+          ]
+        }
+      },
+      "pic": "recelleclore.co.kr-mobile-1798253663247.jpg",
+      "host": "recelleclore.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -1628,6 +2128,34 @@
     }
   ],
   "recelleclore.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 10,
+          "samples": [
+            "p.rc-kicker 12px",
+            "p.rc-kicker 12px",
+            "p 12px"
+          ],
+          "locations": [
+            "font section.rc-hero>div.rc-container.rc-hero-content>p.rc-kicker 12px",
+            "font div.rc-section-head.motion-reveal>div.>p.rc-kicker 12px",
+            "font div.site-footer-top>div.site-footer-company>p. 12px",
+            "font div.site-footer-top>div.site-footer-company>p.site-footer-address 12px",
+            "font div.site-footer-top>div.site-footer-contact>p. 12px",
+            "font div.site-shell>div.site-legal>p. 10px"
+          ]
+        }
+      },
+      "pic": "recelleclore.co.kr-pc-1798253663322.jpg",
+      "host": "recelleclore.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -1701,6 +2229,17 @@
   ],
   "re-lim.com-mobile": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "re-lim.com-mobile-1798253663534.jpg",
+      "host": "re-lim.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1754,6 +2293,17 @@
   ],
   "re-lim.com-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "re-lim.com-pc-1798253663558.jpg",
+      "host": "re-lim.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "touch": {
@@ -1788,6 +2338,62 @@
     }
   ],
   "tneepc.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": false,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "name": {
+          "count": 1,
+          "samples": [
+            "a._no_hover.fixed_transform "
+          ],
+          "locations": [
+            "name div._widget_data>div.widget.inline_widget>a._no_hover.fixed_transform "
+          ]
+        },
+        "touch": {
+          "count": 4,
+          "samples": [
+            "a.fixed_transform 20×20",
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2"
+          ],
+          "locations": [
+            "touch div.inline-blocked.holder>form.icon_on>a.fixed_transform 20×20",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot.is-active 66×2",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot 34×2"
+          ]
+        },
+        "font": {
+          "count": 26,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-performance-label 10px",
+            "p.tne-home-performance-label 10px"
+          ],
+          "locations": [
+            "font div.tne-home-container.tne-home-hero-inner>div.tne-home-hero-copy>p.tne-home-hero-eyebrow 11px",
+            "font div.tne-home-performance>article.tne-home-performance-item>p.tne-home-performance-label 10px",
+            "font div.tne-home-about-grid>div.>p.tne-home-label 11px",
+            "font div.tne-home-capability-list>article.tne-home-capability>p.tne-home-capability-number 10px",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px",
+            "font a.tne-home-navigation-card.is-company>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font a.tne-home-navigation-card.is-project>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font a.tne-home-navigation-card.is-location>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-kicker 10px",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-list-title 9px",
+            "font article.tne-home-current-card>div.tne-home-current-top>p.tne-home-current-index 10px",
+            "font div.tne-home-current-grid>article.tne-home-current-card>p.tne-home-current-location 12px"
+          ]
+        }
+      },
+      "pic": "tneepc.com-mobile-1798253669428.jpg",
+      "host": "tneepc.com"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -1871,6 +2477,53 @@
   ],
   "tneepc.com-pc": [
     {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": false,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 27,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-hero-scroll 9px",
+            "p.tne-home-performance-label 10px"
+          ],
+          "locations": [
+            "font div.tne-home-container.tne-home-hero-inner>div.tne-home-hero-copy>p.tne-home-hero-eyebrow 11px",
+            "font section.tne-home-hero>div.tne-home-hero-bottom>p.tne-home-hero-scroll 9px",
+            "font div.tne-home-performance>article.tne-home-performance-item>p.tne-home-performance-label 10px",
+            "font div.tne-home-about-grid>div.>p.tne-home-label 11px",
+            "font div.tne-home-capability-list>article.tne-home-capability>p.tne-home-capability-number 10px",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px",
+            "font a.tne-home-navigation-card.is-company>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font a.tne-home-navigation-card.is-project>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font a.tne-home-navigation-card.is-location>div.tne-home-navigation-content>p.tne-home-navigation-index 10px",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-kicker 10px",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-list-title 9px",
+            "font article.tne-home-current-card>div.tne-home-current-top>p.tne-home-current-index 10px",
+            "font div.tne-home-current-grid>article.tne-home-current-card>p.tne-home-current-location 12px"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2",
+            "button.tne-home-slider-dot 34×2"
+          ],
+          "locations": [
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot.is-active 66×2",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot 34×2"
+          ]
+        }
+      },
+      "pic": "tneepc.com-pc-1798253669833.jpg",
+      "host": "tneepc.com"
+    },
+    {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
         "font": {
@@ -1936,6 +2589,47 @@
     }
   ],
   "aminternational.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "a.skip 1×1"
+          ],
+          "locations": [
+            "touch html.>body.>a.skip 1×1"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ],
+          "locations": [
+            "clip html.>body.>a.skip 54px"
+          ]
+        },
+        "font": {
+          "count": 2,
+          "samples": [
+            "p.eyebrow 11px",
+            "p.eyebrow 11px"
+          ],
+          "locations": [
+            "font section.shell.section>div.am-reveal.am-visible>p.eyebrow 11px",
+            "font section.shell.section>div.>p.eyebrow 11px"
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-pc-1798253669285.jpg",
+      "host": "aminternational.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
@@ -2020,6 +2714,49 @@
     }
   ],
   "aminternational.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:53:51.906Z",
+      "homeStyle": true,
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "a.skip 1×1"
+          ],
+          "locations": [
+            "touch html.>body.>a.skip 1×1"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ],
+          "locations": [
+            "clip html.>body.>a.skip 54px"
+          ]
+        },
+        "font": {
+          "count": 5,
+          "samples": [
+            "p.eyebrow 11px",
+            "p.product-desc 12px",
+            "p.product-desc 12px"
+          ],
+          "locations": [
+            "font section.shell.section>div.am-reveal.am-visible>p.eyebrow 11px",
+            "font article.product-card.am-reveal>div.product-info>p.product-desc 12px",
+            "font section.shell.section>div.>p.eyebrow 11px"
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-mobile-1798253669277.jpg",
+      "host": "aminternational.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:50:01.326Z",
       "issues": {
