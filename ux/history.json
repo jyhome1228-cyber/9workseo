@@ -1,0 +1,803 @@
+{
+  "terracle.im-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 12,
+          "samples": [
+            "button.is-active 12px",
+            "button 12px",
+            "button 12px"
+          ]
+        },
+        "touch": {
+          "count": 15,
+          "samples": [
+            "a 353×21",
+            "a 353×21",
+            "a 353×21"
+          ]
+        }
+      },
+      "pic": "terracle.im-mobile-1798253130645.jpg"
+    }
+  ],
+  "terracle.im-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 15,
+          "samples": [
+            "a 338×21",
+            "a 338×21",
+            "a 338×21"
+          ]
+        },
+        "font": {
+          "count": 7,
+          "samples": [
+            "h2.tc-cf__heading 12px",
+            "h2.tc-cf__heading 12px",
+            "h2.tc-cf__heading 12px"
+          ]
+        }
+      },
+      "pic": "terracle.im-pc-1798253130652.jpg"
+    }
+  ],
+  "9works.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 19,
+          "samples": [
+            "button.nw-nav-disclosure 22×44",
+            "a 156×21",
+            "a 156×21"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ]
+        },
+        "font": {
+          "count": 20,
+          "samples": [
+            "p 11px",
+            "p 11px",
+            "p 11px"
+          ]
+        }
+      },
+      "pic": "9works.kr-pc-1798253130936.jpg"
+    }
+  ],
+  "9works.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 24,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "p 11px"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ]
+        }
+      },
+      "pic": "9works.kr-mobile-1798253130962.jpg"
+    }
+  ],
+  "s2hcorp.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 167×23",
+            "a 167×23",
+            "a 167×23"
+          ]
+        },
+        "font": {
+          "count": 2,
+          "samples": [
+            "a 12px",
+            "a 12px"
+          ]
+        }
+      },
+      "pic": "s2hcorp.com-mobile-1798253136307.jpg"
+    }
+  ],
+  "s2hcorp.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 195×23",
+            "a 195×23",
+            "a 195×23"
+          ]
+        },
+        "font": {
+          "count": 2,
+          "samples": [
+            "a 12px",
+            "a 12px"
+          ]
+        }
+      },
+      "pic": "s2hcorp.com-pc-1798253136303.jpg"
+    }
+  ],
+  "terrasave.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a.brand 125×19",
+            "a 16×16",
+            "a 16×16"
+          ]
+        },
+        "font": {
+          "count": 3,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "a 12px"
+          ]
+        }
+      },
+      "pic": "terrasave.co.kr-mobile-1798253137251.jpg"
+    }
+  ],
+  "terrasave.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a.brand 136×20",
+            "a 16×16",
+            "a 16×16"
+          ]
+        },
+        "font": {
+          "count": 3,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "a 12px"
+          ]
+        }
+      },
+      "pic": "terrasave.co.kr-pc-1798253137262.jpg"
+    }
+  ],
+  "bramer.cloud-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a.bramer-site-logo 90×18",
+            "button 23×12",
+            "button.active 23×12"
+          ]
+        },
+        "font": {
+          "count": 21,
+          "samples": [
+            "button.active 11px",
+            "button 11px",
+            "button.bramer-site-start 11px"
+          ]
+        }
+      },
+      "pic": "bramer.cloud-mobile-1798253141870.jpg"
+    }
+  ],
+  "bramer.cloud-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 22,
+          "samples": [
+            "a.bramer-site-logo 109×22",
+            "a 61×21",
+            "a 49×21"
+          ]
+        },
+        "font": {
+          "count": 18,
+          "samples": [
+            "button.active 12px",
+            "button 12px",
+            "button.bramer-hero-tech-link 12px"
+          ]
+        }
+      },
+      "pic": "bramer.cloud-pc-1798253141915.jpg"
+    }
+  ],
+  "orientive.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 8,
+          "samples": [
+            "a.home-text-link 97×21",
+            "a.home-text-link 129×22",
+            "a.home-text-link 130×21"
+          ]
+        },
+        "font": {
+          "count": 5,
+          "samples": [
+            "button.orv-quick-action.orv-quick-action--chat 11px",
+            "a.orv-quick-action 11px",
+            "a.orv-quick-action.orv-quick-action--inquiry 11px"
+          ]
+        }
+      },
+      "pic": "orientive.co.kr-mobile-1798253143436.jpg"
+    }
+  ],
+  "orientive.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 10,
+          "samples": [
+            "a.home-text-link 105×22",
+            "a.home-text-link 129×22",
+            "a.home-text-link 141×22"
+          ]
+        }
+      },
+      "pic": "orientive.co.kr-pc-1798253143434.jpg"
+    }
+  ],
+  "lumieltech.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 2,
+          "samples": [
+            "p.visual-note.applications-note 11px",
+            "a.back-top 12px"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "a 80×23",
+            "a 39×23",
+            "a 50×23"
+          ]
+        }
+      },
+      "pic": "lumieltech.com-mobile-1798253147528.jpg"
+    }
+  ],
+  "lumieltech.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "p.visual-note.applications-note 12px"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "a 80×23",
+            "a 39×23",
+            "a 50×23"
+          ]
+        }
+      },
+      "pic": "lumieltech.com-pc-1798253147525.jpg"
+    }
+  ],
+  "elevos.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 22,
+          "samples": [
+            "a 110×14",
+            "a.hero-beta 191×13",
+            "a 88×19"
+          ]
+        },
+        "font": {
+          "count": 19,
+          "samples": [
+            "a 12px",
+            "a.public-play 11px",
+            "a.signup-nudge 12px"
+          ]
+        }
+      },
+      "pic": "elevos.co.kr-mobile-1798253149486.jpg"
+    }
+  ],
+  "elevos.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 23,
+          "samples": [
+            "a 155×19",
+            "a 35×20",
+            "a.hero-beta 196×14"
+          ]
+        },
+        "font": {
+          "count": 16,
+          "samples": [
+            "a.hero-beta 12px",
+            "p.eyebrow 11px",
+            "p 12px"
+          ]
+        }
+      },
+      "pic": "elevos.co.kr-pc-1798253149644.jpg"
+    }
+  ],
+  "dyumi.site-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 11,
+          "samples": [
+            "a.play 12px",
+            "p 12px",
+            "p 12px"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "a.text-link 85×22",
+            "a.text-link 89×22",
+            "a.text-link 103×22"
+          ]
+        }
+      },
+      "pic": "dyumi.site-mobile-1798253153042.jpg"
+    }
+  ],
+  "dyumi.site-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 10,
+          "samples": [
+            "a.text-link 85×22",
+            "a.text-link 89×22",
+            "a.text-link 103×22"
+          ]
+        },
+        "font": {
+          "count": 1,
+          "samples": [
+            "a 12px"
+          ]
+        }
+      },
+      "pic": "dyumi.site-pc-1798253153046.jpg"
+    }
+  ],
+  "pipeghost.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "a.brand 0px"
+          ]
+        }
+      },
+      "pic": "pipeghost.co.kr-pc-1798253155433.jpg"
+    }
+  ],
+  "pipeghost.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "a.brand 0px"
+          ]
+        }
+      },
+      "pic": "pipeghost.co.kr-mobile-1798253155437.jpg"
+    }
+  ],
+  "ptglaw.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 25,
+          "samples": [
+            "button 22×30",
+            "button 22×30",
+            "button 22×30"
+          ]
+        },
+        "font": {
+          "count": 11,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "p 12px"
+          ]
+        }
+      },
+      "pic": "ptglaw.co.kr-pc-1798253158901.jpg"
+    }
+  ],
+  "ptglaw.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 16,
+          "samples": [
+            "button.ptg-site-header__menu 0px",
+            "a 12.5px",
+            "a 12.5px"
+          ]
+        },
+        "touch": {
+          "count": 17,
+          "samples": [
+            "button 22×30",
+            "button 22×30",
+            "button 22×30"
+          ]
+        }
+      },
+      "pic": "ptglaw.co.kr-mobile-1798253158907.jpg"
+    }
+  ],
+  "tp1977.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a.home-inline-link 137×22",
+            "a 353×19",
+            "a 353×19"
+          ]
+        },
+        "font": {
+          "count": 12,
+          "samples": [
+            "button 11px",
+            "p 12px",
+            "p 12px"
+          ]
+        }
+      },
+      "pic": "tp1977.com-mobile-1798253161145.jpg"
+    }
+  ],
+  "tp1977.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 13,
+          "samples": [
+            "a 24×22",
+            "a 47×22",
+            "a 47×22"
+          ]
+        },
+        "font": {
+          "count": 12,
+          "samples": [
+            "button 11px",
+            "p 12px",
+            "p 12px"
+          ]
+        }
+      },
+      "pic": "tp1977.com-pc-1798253161146.jpg"
+    }
+  ],
+  "finebpkg.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 94×20",
+            "a 124×24",
+            "a 124×24"
+          ]
+        },
+        "font": {
+          "count": 16,
+          "samples": [
+            "a 12px",
+            "p 12px",
+            "p 12px"
+          ]
+        },
+        "clip": {
+          "count": 4,
+          "samples": [
+            "a.home-feature-card 98px",
+            "a.home-feature-card 85px",
+            "a.home-feature-card 98px"
+          ]
+        }
+      },
+      "pic": "finebpkg.com-mobile-1798253164457.jpg"
+    }
+  ],
+  "finebpkg.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 15,
+          "samples": [
+            "a 51×22",
+            "a 51×22",
+            "a 51×22"
+          ]
+        },
+        "font": {
+          "count": 16,
+          "samples": [
+            "a 12px",
+            "p 12px",
+            "p 12px"
+          ]
+        }
+      },
+      "pic": "finebpkg.com-pc-1798253164461.jpg"
+    }
+  ],
+  "recelleclore.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 2,
+          "samples": [
+            "a.site-brand 185×22",
+            "a 91×20"
+          ]
+        },
+        "font": {
+          "count": 20,
+          "samples": [
+            "p.rc-kicker 12px",
+            "a.rc-text-link 11px",
+            "p.rc-kicker 12px"
+          ]
+        }
+      },
+      "pic": "recelleclore.co.kr-mobile-1798253167141.jpg"
+    }
+  ],
+  "recelleclore.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 10,
+          "samples": [
+            "a 42×22",
+            "a 37×22",
+            "a 26×22"
+          ]
+        },
+        "font": {
+          "count": 27,
+          "samples": [
+            "p.rc-kicker 12px",
+            "a.rc-text-link 12px",
+            "p.rc-kicker 12px"
+          ]
+        }
+      },
+      "pic": "recelleclore.co.kr-pc-1798253167142.jpg"
+    }
+  ],
+  "re-lim.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 3,
+          "samples": [
+            "a 11px",
+            "a 11px",
+            "a 11px"
+          ]
+        },
+        "touch": {
+          "count": 2,
+          "samples": [
+            "a 43×19",
+            "a 89×19"
+          ]
+        }
+      },
+      "pic": "re-lim.com-mobile-1798253170332.jpg"
+    }
+  ],
+  "re-lim.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 8,
+          "samples": [
+            "button.is-active 9×9",
+            "button 9×9",
+            "button 9×9"
+          ]
+        }
+      },
+      "pic": "re-lim.com-pc-1798253170330.jpg"
+    }
+  ],
+  "tneepc.com-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "name": {
+          "count": 1,
+          "samples": [
+            "a._no_hover.fixed_transform "
+          ]
+        },
+        "touch": {
+          "count": 4,
+          "samples": [
+            "a.fixed_transform 20×20",
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2"
+          ]
+        },
+        "font": {
+          "count": 26,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-performance-label 10px",
+            "p.tne-home-performance-label 10px"
+          ]
+        }
+      },
+      "pic": "tneepc.com-mobile-1798253174316.jpg"
+    }
+  ],
+  "tneepc.com-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "font": {
+          "count": 27,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-hero-scroll 9px",
+            "p.tne-home-performance-label 10px"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2",
+            "button.tne-home-slider-dot 34×2"
+          ]
+        }
+      },
+      "pic": "tneepc.com-pc-1798253174322.jpg"
+    }
+  ],
+  "aminternational.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 15,
+          "samples": [
+            "a.skip 1×1",
+            "a 50×21",
+            "a 103×21"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ]
+        },
+        "font": {
+          "count": 20,
+          "samples": [
+            "button.home-hero-pause 12px",
+            "p.eyebrow 11px",
+            "p.product-meta 11px"
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-pc-1798253176567.jpg"
+    }
+  ],
+  "aminternational.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T02:45:24.812Z",
+      "issues": {
+        "touch": {
+          "count": 16,
+          "samples": [
+            "a.skip 1×1",
+            "a.logo 170×20",
+            "a 45×20"
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ]
+        },
+        "font": {
+          "count": 19,
+          "samples": [
+            "button.home-hero-pause 12px",
+            "p.eyebrow 11px",
+            "p.product-meta 11px"
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-mobile-1798253176583.jpg"
+    }
+  ]
+}
