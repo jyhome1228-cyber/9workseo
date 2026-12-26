@@ -26,7 +26,7 @@ function reviewPage({sites,selected,mode,prior,uxData,heading,panel,esc,tag,empt
  const count=r=>Object.keys(r.issues).length
  const status=(id,m)=>{
   const r=rows[id+'-'+m]?.[0]
-  return !shared(id)?'로컬 전용':!r?'기록 없음':r.error?'검사 실패':count(r)?count(r)+'개 유형':'이상 미감지'
+  return (globalThis.nwRestrictedDomains||[]).includes(id)?'자동 제외':!shared(id)?'로컬 전용':!r?'기록 없음':r.error?'검사 실패':count(r)?count(r)+'개 유형':'이상 미감지'
  }
  const button=(id,m,title)=>'<button class="btn '+(id===selected&&mode===m?'primary':'secondary')+'" data-review="'+esc(id)+'" data-mode="'+m+'">'+title+'</button>'
  const list=sites.map(s=>'<div class="uxrow"><strong>'+esc(s.name)+'</strong>'+['pc','mobile'].map(m=>button(s.id,m,status(s.id,m))).join('')+'</div>').join('')
@@ -36,7 +36,8 @@ function reviewPage({sites,selected,mode,prior,uxData,heading,panel,esc,tag,empt
  const history=rows[selected+'-'+mode]||[],current=history[0],before=history[prior]
  const tabs=button(selected,'pc','PC')+button(selected,'mobile','모바일')
  let body=''
- if(!shared(selected))body=empty('브라우저에만 등록된 사이트','자동 검사에 포함하려면 저장소 registry.js에 공개 주소를 추가하세요.')
+ if((globalThis.nwRestrictedDomains||[]).includes(selected))body=empty('공개 캡처 제외','운영 전용 또는 noindex 사이트입니다. 승인된 운영 검수로 별도 관리합니다.')
+ else if(!shared(selected))body=empty('브라우저에만 등록된 사이트','자동 검사에 포함하려면 저장소 registry.js에 공개 주소를 추가하세요.')
  else if(!current)body=empty(uxData.unavailable?'진단 기록을 불러올 수 없습니다.':'첫 검사 대기','실행 기록을 확인한 뒤 새로고침하세요.')
  else{
   const picture=(r,label)=>'<div><p>'+label+' · '+esc(date(r))+'</p>'+(r.error?tag('검사 실패 · '+r.error,'warn'):'<a target="_blank" rel="noopener" href="'+base+esc(r.pic)+'"><img alt="'+label+' 화면 확대" src="'+base+esc(r.pic)+'"></a>')+'</div>'

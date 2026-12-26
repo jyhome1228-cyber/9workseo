@@ -34,7 +34,7 @@ function inspect(){
 async function run(){
  const browser=await chromium.launch({})
  const file='ux/history.json', history=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):{}
- const stamp=new Date().toISOString(), jobs=nwRegistry.flatMap(([,url])=>['pc','mobile'].map(mode=>({mode,url})))
+ const stamp=new Date().toISOString(), jobs=nwRegistry.filter(([,url])=>!nwRestrictedDomains.includes(new URL(url).hostname)).flatMap(([,url])=>['pc','mobile'].map(mode=>({mode,url})))
  async function worker(){
   while(jobs.length){
    const {mode,url}=jobs.shift(), key=new URL(url).hostname+'-'+mode
