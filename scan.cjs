@@ -1,0 +1,59 @@
+const fs=require('node:fs'), {chromium,devices}=require('playwright')
+require('./registry.js')
+function inspect(){
+ const found={}
+ function add(key,el,value){
+   const row=found[key]??={count:0,samples:[]}
+   row.count++
+   if(row.samples.length<3) row.samples.push([el.localName,...Array.from(el.classList).slice(0,2)].join('.').slice(0,70)+' '+value)
+ }
+ const root=document.documentElement
+ if(root.scrollWidth>innerWidth+2)add('overflow',root,root.scrollWidth+'px')
+ if(!document.querySelector('meta[name=viewport]') && screen.width<600)add('viewport',root,'')
+ for(const el of document.querySelectorAll('p,li,h1,h2,h3,a,button,input,select,textarea,img,[role=button]')){
+   const r=el.getBoundingClientRect(), s=getComputedStyle(el)
+   if(!r.width||!r.height||r.right<=0||r.left>=innerWidth||!el.checkVisibility({opacityProperty:true,visibilityProperty:true}))continue
+   if(el.matches('img')){
+     if(el.complete&&!el.naturalWidth&&el.currentSrc)add('broken',el,'')
+     if(el.naturalWidth && s.objectFit==='fill' && Math.abs(Math.log((r.width/r.height)/(el.naturalWidth/el.naturalHeight)))>.15)add('ratio',el,Math.round(r.width)+'×'+Math.round(r.height))
+     continue
+   }
+   if(el.matches('button,[role=button],a[href],input,select,textarea') && s.display!=='inline' && Math.min(r.width,r.height)<24)add('touch',el,Math.round(r.width)+'×'+Math.round(r.height))
+   if(el.matches('button,a[href],[role=button]')&&!el.innerText.trim()&&!el.title&&!el.ariaLabel&&!el.hasAttribute('aria-labelledby')&&!el.querySelector('img[alt]:not([alt=""]),svg title'))add('name',el,'')
+   if(!el.innerText?.trim())continue
+   const size=parseFloat(s.fontSize)
+   if(size<13)add('font',el,s.fontSize)
+   if(el.matches('p,li')&&r.height>size*2&&parseFloat(s.lineHeight)<size*1.3)add('leading',el,s.lineHeight)
+   if(el.scrollWidth>el.clientWidth+3&&el.clientWidth&&s.overflowX==='hidden')add('clip',el,el.scrollWidth+'px')
+ }
+ return found
+}
+async function run(){
+ const browser=await chromium.launch({})
+ const file='ux/history.json', history=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):{}
+ const stamp=new Date().toISOString(), jobs=nwRegistry.flatMap(([,url])=>['pc','mobile'].map(mode=>({mode,url})))
+ async function worker(){
+  while(jobs.length){
+   const {mode,url}=jobs.shift(), key=new URL(url).hostname+'-'+mode
+   const ctx=await browser.newContext({...(mode==='mobile'?devices['Pixel 5']:{viewport:{width:1440,height:900}}),locale:'ko-KR',timezoneId:'Asia/Seoul',ignoreHTTPSErrors:!!process.env.LOCAL,deviceScaleFactor:1})
+   const page=await ctx.newPage(), row={stamp}
+   try{
+    const res=await page.goto(url,{waitUntil:'domcontentloaded',timeout:35000})
+    if(!res?.ok())throw Error('HTTP '+res?.status())
+    await page.waitForTimeout(5000)
+    if(/Just a moment|Access denied|Attention Required/i.test(await page.title())||!await page.locator('body').evaluate(b=>!!(b.innerText.trim()||b.querySelector('canvas,img,video'))))throw Error('화면 확인 불가')
+    const issues=await page.evaluate(inspect)
+    const pic=key+'-'+Date.now()+'.jpg'
+    await page.screenshot({path:'ux/'+pic,quality:72,animations:'disabled',timeout:12000})
+    Object.assign(row,{issues,pic})
+   }catch(e){row.error=/^HTTP |^화면/.test(e.message)?e.message:e.message.match(/ERR_\w+/)?.[0]||'접속 또는 렌더링 실패'}
+   finally{await ctx.close()}
+   const rows=history[key]??=[]
+   rows.unshift(row)
+   for(const old of rows.splice(8))if(old.pic&&/^[\w.-]+\.jpg$/.test(old.pic))fs.rmSync('ux/'+old.pic,{force:true})
+   console.log(key,row.error||Object.keys(row.issues).length)
+  }
+ }
+ try{await Promise.all(Array.from({length:4},worker));fs.writeFileSync(file,JSON.stringify(history,null,2))}finally{await browser.close()}
+}
+run()
