@@ -1,6 +1,18 @@
 {
   "terracle.im-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "terracle.im-mobile-1798286106401.jpg",
+      "host": "terracle.im"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -123,6 +135,18 @@
   ],
   "terracle.im-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "terracle.im-pc-1798286106448.jpg",
+      "host": "terracle.im"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -241,6 +265,28 @@
     }
   ],
   "9works.kr-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1425
+      ],
+      "issues": {
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ],
+          "locations": [
+            "clip body.nw-home-page>main.>h1. 168px · "
+          ]
+        }
+      },
+      "pic": "9works.kr-pc-1798286106518.jpg",
+      "host": "9works.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -379,6 +425,28 @@
   ],
   "9works.kr-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "clip": {
+          "count": 1,
+          "samples": [
+            "h1 168px"
+          ],
+          "locations": [
+            "clip body.nw-home-page>main.>h1. 168px · "
+          ]
+        }
+      },
+      "pic": "9works.kr-mobile-1798286106476.jpg",
+      "host": "9works.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -496,6 +564,18 @@
   ],
   "s2hcorp.com-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "s2hcorp.com-mobile-1798286105670.jpg",
+      "host": "s2hcorp.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -583,6 +663,18 @@
   ],
   "s2hcorp.com-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "s2hcorp.com-pc-1798286105636.jpg",
+      "host": "s2hcorp.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -669,6 +761,25 @@
     }
   ],
   "terrasave.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          125,
+          24,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "terrasave.co.kr-mobile-1798286111275.jpg",
+      "host": "terrasave.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -776,6 +887,25 @@
     }
   ],
   "terrasave.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          136,
+          24,
+          "17px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "terrasave.co.kr-pc-1798286111280.jpg",
+      "host": "terrasave.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -887,6 +1017,30 @@
     }
   ],
   "bramer.cloud-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 2,
+          "samples": [
+            "button.bramer-site-start 12px",
+            "p.bramer-home-overline 12px"
+          ],
+          "locations": [
+            "font div.bramer-site-header-inner>div.bramer-site-actions>button.bramer-site-start 12px · bramer-site-header",
+            "font section.bramer-home-hero>div.bramer-home-hero-content.bramer-will-reveal>p.bramer-home-overline 12px · bramer-home-hero"
+          ]
+        }
+      },
+      "pic": "bramer.cloud-mobile-1798286112171.jpg",
+      "host": "bramer.cloud"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -1037,6 +1191,18 @@
   ],
   "bramer.cloud-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "bramer.cloud-pc-1798286112173.jpg",
+      "host": "bramer.cloud"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -1167,6 +1333,39 @@
     }
   ],
   "orientive.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".orv-quick-action": [
+          62,
+          62,
+          "12px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 3,
+          "samples": [
+            "button.orv-quick-action.orv-quick-action--chat 12px",
+            "a.orv-quick-action 12px",
+            "a.orv-quick-action.orv-quick-action--inquiry 12px"
+          ],
+          "locations": [
+            "font body.orv-home.orv-quick-rail>nav.>button.orv-quick-action.orv-quick-action--chat 12px · ",
+            "font body.orv-home.orv-quick-rail>nav.>a.orv-quick-action 12px · ",
+            "font body.orv-home.orv-quick-rail>nav.>a.orv-quick-action.orv-quick-action--inquiry 12px · "
+          ]
+        }
+      },
+      "pic": "orientive.co.kr-mobile-1798286112801.jpg",
+      "host": "orientive.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -1320,6 +1519,25 @@
   ],
   "orientive.co.kr-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".orv-quick-action": [
+          76,
+          76,
+          "13px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "orientive.co.kr-pc-1798286112816.jpg",
+      "host": "orientive.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -1410,6 +1628,18 @@
   ],
   "lumieltech.com-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "lumieltech.com-mobile-1798286116902.jpg",
+      "host": "lumieltech.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -1499,6 +1729,18 @@
   ],
   "lumieltech.com-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "lumieltech.com-pc-1798286116906.jpg",
+      "host": "lumieltech.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -1584,6 +1826,18 @@
     }
   ],
   "elevos.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "elevos.co.kr-mobile-1798286118320.jpg",
+      "host": "elevos.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -1728,6 +1982,18 @@
   ],
   "elevos.co.kr-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "elevos.co.kr-pc-1798286118277.jpg",
+      "host": "elevos.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -1869,6 +2135,25 @@
   ],
   "dyumi.site-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          104,
+          46,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "dyumi.site-mobile-1798286118739.jpg",
+      "host": "dyumi.site"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -1986,6 +2271,25 @@
   ],
   "dyumi.site-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          150,
+          58,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "dyumi.site-pc-1798286118421.jpg",
+      "host": "dyumi.site"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -2092,6 +2396,25 @@
   ],
   "pipeghost.co.kr-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          154,
+          42,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "pipeghost.co.kr-pc-1798286122670.jpg",
+      "host": "pipeghost.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -2171,6 +2494,25 @@
   ],
   "pipeghost.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          116,
+          36,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "pipeghost.co.kr-mobile-1798286122665.jpg",
+      "host": "pipeghost.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -2249,6 +2591,25 @@
     }
   ],
   "ptglaw.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".ptg-site-header__menu": [
+          0,
+          0,
+          "14px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "ptglaw.co.kr-pc-1798286124441.jpg",
+      "host": "ptglaw.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -2402,6 +2763,35 @@
   ],
   "ptglaw.co.kr-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".ptg-site-header__menu": [
+          44,
+          44,
+          "0px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "button.ptg-site-header__menu 0px"
+          ],
+          "locations": [
+            "font header.ptg-site-header>div.ptg-site-header__inner>button.ptg-site-header__menu 0px · ptg-site-header"
+          ]
+        }
+      },
+      "pic": "ptglaw.co.kr-mobile-1798286124398.jpg",
+      "host": "ptglaw.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -2551,6 +2941,25 @@
   ],
   "tp1977.com-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          162,
+          27,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "tp1977.com-mobile-1798286124088.jpg",
+      "host": "tp1977.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -2659,6 +3068,25 @@
     }
   ],
   "tp1977.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".site-header .brand": [
+          204,
+          34,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "tp1977.com-pc-1798286124092.jpg",
+      "host": "tp1977.com"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -2774,6 +3202,31 @@
     }
   ],
   "finebpkg.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".home-feature-grid:not(.compact-categories)": [
+          361,
+          774,
+          "15px",
+          "173.5px 173.5px"
+        ],
+        ".home-feature-grid.compact-categories": [
+          361,
+          664,
+          "15px",
+          "174.5px 174.5px"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "finebpkg.com-mobile-1798286128238.jpg",
+      "host": "finebpkg.com"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -2929,6 +3382,31 @@
   ],
   "finebpkg.com-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".home-feature-grid:not(.compact-categories)": [
+          1368,
+          373,
+          "15px",
+          "327px 327px 327px 327px"
+        ],
+        ".home-feature-grid.compact-categories": [
+          1368,
+          440,
+          "15px",
+          "442.656px 442.672px 442.656px"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "finebpkg.com-pc-1798286128229.jpg",
+      "host": "finebpkg.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -3054,6 +3532,18 @@
     }
   ],
   "recelleclore.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "recelleclore.co.kr-mobile-1798286130567.jpg",
+      "host": "recelleclore.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -3182,6 +3672,18 @@
   ],
   "recelleclore.co.kr-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "recelleclore.co.kr-pc-1798286130120.jpg",
+      "host": "recelleclore.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -3306,6 +3808,31 @@
   ],
   "re-lim.com-mobile": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".relim-index button": [
+          0,
+          0,
+          "15px",
+          "none"
+        ],
+        ".site-header .brand": [
+          112,
+          34,
+          "20px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {},
+      "pic": "re-lim.com-mobile-1798286130196.jpg",
+      "host": "re-lim.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -3420,6 +3947,31 @@
   ],
   "re-lim.com-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {
+        ".relim-index button": [
+          24,
+          24,
+          "16px",
+          "none"
+        ],
+        ".site-header .brand": [
+          132,
+          40,
+          "20px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {},
+      "pic": "re-lim.com-pc-1798286130459.jpg",
+      "host": "re-lim.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {
@@ -3515,6 +4067,65 @@
     }
   ],
   "tneepc.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "name": {
+          "count": 1,
+          "samples": [
+            "a._no_hover.fixed_transform "
+          ],
+          "locations": [
+            "name div._widget_data>div.widget.inline_widget>a._no_hover.fixed_transform  · "
+          ]
+        },
+        "touch": {
+          "count": 4,
+          "samples": [
+            "a.fixed_transform 20×20",
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2"
+          ],
+          "locations": [
+            "touch div.inline-blocked.holder>form.icon_on>a.fixed_transform 20×20 · ",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot.is-active 66×2 · tne-home-hero",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot 34×2 · tne-home-hero"
+          ]
+        },
+        "font": {
+          "count": 26,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-performance-label 10px",
+            "p.tne-home-performance-label 10px"
+          ],
+          "locations": [
+            "font div.tne-home-container.tne-home-hero-inner>div.tne-home-hero-copy>p.tne-home-hero-eyebrow 11px · tne-home-hero",
+            "font div.tne-home-performance>article.tne-home-performance-item>p.tne-home-performance-label 10px · ",
+            "font div.tne-home-about-grid>div.>p.tne-home-label 11px · tne-home-section tne-home-about-section",
+            "font div.tne-home-capability-list>article.tne-home-capability>p.tne-home-capability-number 10px · tne-home-section tne-home-about-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-company>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-project>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-location>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-kicker 10px · tne-home-section",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-list-title 9px · tne-home-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section tne-home-current-section",
+            "font article.tne-home-current-card>div.tne-home-current-top>p.tne-home-current-index 10px · tne-home-section tne-home-current-section",
+            "font div.tne-home-current-grid>article.tne-home-current-card>p.tne-home-current-location 12px · tne-home-section tne-home-current-section"
+          ]
+        }
+      },
+      "pic": "tneepc.com-mobile-1798286136110.jpg",
+      "host": "tneepc.com"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": false,
@@ -3772,6 +4383,56 @@
   ],
   "tneepc.com-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 27,
+          "samples": [
+            "p.tne-home-hero-eyebrow 11px",
+            "p.tne-home-hero-scroll 9px",
+            "p.tne-home-performance-label 10px"
+          ],
+          "locations": [
+            "font div.tne-home-container.tne-home-hero-inner>div.tne-home-hero-copy>p.tne-home-hero-eyebrow 11px · tne-home-hero",
+            "font section.tne-home-hero>div.tne-home-hero-bottom>p.tne-home-hero-scroll 9px · tne-home-hero",
+            "font div.tne-home-performance>article.tne-home-performance-item>p.tne-home-performance-label 10px · ",
+            "font div.tne-home-about-grid>div.>p.tne-home-label 11px · tne-home-section tne-home-about-section",
+            "font div.tne-home-capability-list>article.tne-home-capability>p.tne-home-capability-number 10px · tne-home-section tne-home-about-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-company>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-project>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font a.tne-home-navigation-card.is-location>div.tne-home-navigation-content>p.tne-home-navigation-index 10px · tne-home-section tne-home-navigation-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-kicker 10px · tne-home-section",
+            "font div.tne-home-map-layout>aside.tne-home-map-panel>p.tne-home-map-panel-list-title 9px · tne-home-section",
+            "font div.tne-home-section-head>div.>p.tne-home-label 11px · tne-home-section tne-home-current-section",
+            "font article.tne-home-current-card>div.tne-home-current-top>p.tne-home-current-index 10px · tne-home-section tne-home-current-section",
+            "font div.tne-home-current-grid>article.tne-home-current-card>p.tne-home-current-location 12px · tne-home-section tne-home-current-section"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "button.tne-home-slider-dot.is-active 66×2",
+            "button.tne-home-slider-dot 34×2",
+            "button.tne-home-slider-dot 34×2"
+          ],
+          "locations": [
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot.is-active 66×2 · tne-home-hero",
+            "touch div.tne-home-hero-bottom>div.tne-home-slider-control>button.tne-home-slider-dot 34×2 · tne-home-hero"
+          ]
+        }
+      },
+      "pic": "tneepc.com-pc-1798286136028.jpg",
+      "host": "tneepc.com"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": false,
       "focusChecks": {},
@@ -3986,6 +4647,37 @@
   ],
   "aminternational.co.kr-pc": [
     {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "a.skip 1×1"
+          ],
+          "locations": [
+            "touch html.>body.>a.skip 1×1 · "
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ],
+          "locations": [
+            "clip html.>body.>a.skip 54px · "
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-pc-1798286136357.jpg",
+      "host": "aminternational.co.kr"
+    },
+    {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
       "focusChecks": {},
@@ -4172,6 +4864,37 @@
     }
   ],
   "aminternational.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": true,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "a.skip 1×1"
+          ],
+          "locations": [
+            "touch html.>body.>a.skip 1×1 · "
+          ]
+        },
+        "clip": {
+          "count": 1,
+          "samples": [
+            "a.skip 54px"
+          ],
+          "locations": [
+            "clip html.>body.>a.skip 54px · "
+          ]
+        }
+      },
+      "pic": "aminternational.co.kr-mobile-1798286136366.jpg",
+      "host": "aminternational.co.kr"
+    },
     {
       "stamp": "2026-12-26T02:59:46.925Z",
       "homeStyle": true,
@@ -4360,6 +5083,1187 @@
         }
       },
       "pic": "aminternational.co.kr-mobile-1798253176583.jpg"
+    }
+  ],
+  "bdlab.me-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "a.bd-client-cta 11px"
+          ],
+          "locations": [
+            "font header.bd-header>div.bd-header-right>a.bd-client-cta 11px · bd-header"
+          ]
+        },
+        "touch": {
+          "count": 10,
+          "samples": [
+            "button.bd-menu-button 26×18",
+            "a 349×17",
+            "a 349×17"
+          ],
+          "locations": [
+            "touch header.bd-header>div.bd-header-right>button.bd-menu-button 26×18 · bd-header",
+            "touch div.>div.bd-footer-links>a. 349×17 · bd-footer"
+          ]
+        }
+      },
+      "pic": "bdlab.me-mobile-1798286136218.jpg",
+      "host": "bdlab.me"
+    }
+  ],
+  "bdlab.me-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 14,
+          "samples": [
+            "a 35×16",
+            "a 57×16",
+            "a 48×16"
+          ],
+          "locations": [
+            "touch header.bd-header>nav.bd-header-nav>a. 35×16 · bd-header-nav",
+            "touch header.bd-header>nav.bd-header-nav>a. 57×16 · bd-header-nav",
+            "touch header.bd-header>nav.bd-header-nav>a. 48×16 · bd-header-nav",
+            "touch header.bd-header>nav.bd-header-nav>a. 43×16 · bd-header-nav",
+            "touch header.bd-header>nav.bd-header-nav>a. 45×16 · bd-header-nav",
+            "touch div.>div.bd-footer-links>a. 382×17 · bd-footer"
+          ]
+        },
+        "font": {
+          "count": 1,
+          "samples": [
+            "a.bd-client-cta 12px"
+          ],
+          "locations": [
+            "font header.bd-header>div.bd-header-right>a.bd-client-cta 12px · bd-header"
+          ]
+        }
+      },
+      "pic": "bdlab.me-pc-1798286136202.jpg",
+      "host": "bdlab.me"
+    }
+  ],
+  "aesost.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 12,
+          "samples": [
+            "p.eyebrow 12px",
+            "p.eyebrow 12px",
+            "p.aesost-footer-kicker 10px"
+          ],
+          "locations": [
+            "font div.shell.hero-grid>div.hero-copy>p.eyebrow 12px · hero",
+            "font div.shell>div.section-head>p.eyebrow 12px · section home-core pack-section",
+            "font div.aesost-footer-main>div.aesost-footer-brand>p.aesost-footer-kicker 10px · dev-footer",
+            "font div.aesost-footer-side>div.aesost-footer-block>p. 12px · dev-footer",
+            "font div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 12px · dev-footer",
+            "font div.aesost-footer-block>nav.aesost-footer-menu>a. 12px · aesost-footer-menu"
+          ]
+        },
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 43×20",
+            "a 43×20",
+            "a 43×20"
+          ],
+          "locations": [
+            "touch div.home-core-grid>article.home-core-card.pack-section>a. 43×20 · section home-core pack-section",
+            "touch div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 93×20 · dev-footer",
+            "touch div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 77×20 · dev-footer"
+          ]
+        }
+      },
+      "pic": "aesost.com-mobile-1798286141756.jpg",
+      "host": "aesost.com"
+    }
+  ],
+  "aesost.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 7,
+          "samples": [
+            "a 22×72",
+            "a 43×20",
+            "a 43×20"
+          ],
+          "locations": [
+            "touch div.shell.dev-header-inner>nav.dev-nav>a. 22×72 · dev-nav",
+            "touch div.home-core-grid>article.home-core-card.pack-section>a. 43×20 · section home-core pack-section",
+            "touch div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 93×20 · dev-footer",
+            "touch div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 77×20 · dev-footer"
+          ]
+        },
+        "font": {
+          "count": 13,
+          "samples": [
+            "a.dev-contact 12px",
+            "p.eyebrow 12px",
+            "p.eyebrow 12px"
+          ],
+          "locations": [
+            "font header.dev-header>div.shell.dev-header-inner>a.dev-contact 12px · dev-header",
+            "font div.shell.hero-grid>div.hero-copy>p.eyebrow 12px · hero",
+            "font div.shell>div.section-head>p.eyebrow 12px · section home-core pack-section",
+            "font div.aesost-footer-main>div.aesost-footer-brand>p.aesost-footer-kicker 10px · dev-footer",
+            "font div.aesost-footer-side>div.aesost-footer-block>p. 12px · dev-footer",
+            "font div.aesost-footer-side>div.aesost-footer-block>a.aesost-footer-link 12px · dev-footer",
+            "font div.aesost-footer-block>nav.aesost-footer-menu>a. 12px · aesost-footer-menu"
+          ]
+        }
+      },
+      "pic": "aesost.com-pc-1798286141818.jpg",
+      "host": "aesost.com"
+    }
+  ],
+  "jncostech.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          184,
+          35,
+          "14px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 31,
+          "samples": [
+            "p 12.5px",
+            "p 12.5px",
+            "p 12.5px"
+          ],
+          "locations": [
+            "font section.home-intro>div.site-container.home-center-block>p. 12.5px · home-intro",
+            "font div.business-grid>article.business-card>p. 12.5px · home-business",
+            "font div.site-container>div.tech-grid>button.tech-trigger.is-active 11.5px · home-technology",
+            "font div.site-container>div.tech-grid>button.tech-trigger 11.5px · home-technology",
+            "font section.home-tech-detail>div.home-tech-detail-head>p. 12.5px · home-tech-detail",
+            "font div.home-tech-detail-grid>div.>p. 12px · home-tech-detail",
+            "font section.home-cta>div.site-container.home-center-block>p. 12.5px · home-cta",
+            "font div.global-footer-top>div.global-footer-contact>p. 12.5px · global-footer",
+            "font div.global-footer-contact>p.>a. 12.5px · global-footer",
+            "font div.global-footer-bottom>div.global-footer-legal>a. 12px · global-footer"
+          ]
+        },
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a 34×19",
+            "a 119×19",
+            "a 67×19"
+          ],
+          "locations": [
+            "touch div.>div.global-footer-links>a. 34×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 119×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 67×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 62×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 110×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 82×19 · global-footer",
+            "touch div.>div.global-footer-links>a. 84×19 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 74×20 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 72×20 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 73×20 · global-footer"
+          ]
+        }
+      },
+      "pic": "jncostech.com-mobile-1798286141975.jpg",
+      "host": "jncostech.com"
+    }
+  ],
+  "jncostech.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          266,
+          49,
+          "14px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 24,
+          "samples": [
+            "button.language-switcher-trigger 11px",
+            "p 12.5px",
+            "p 12.5px"
+          ],
+          "locations": [
+            "font nav.site-nav>div.language-switcher>button.language-switcher-trigger 11px · site-nav",
+            "font div.business-grid>article.business-card>p. 12.5px · home-business",
+            "font div.site-container>div.tech-grid>button.tech-trigger.is-active 11.5px · home-technology",
+            "font div.site-container>div.tech-grid>button.tech-trigger 11.5px · home-technology",
+            "font section.home-tech-detail>div.home-tech-detail-head>p. 12.5px · home-tech-detail",
+            "font div.home-tech-detail-grid>div.>p. 12px · home-tech-detail",
+            "font div.global-footer-bottom>div.global-footer-legal>a. 12px · global-footer"
+          ]
+        },
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a 39×20",
+            "a 129×20",
+            "a 73×20"
+          ],
+          "locations": [
+            "touch div.>div.global-footer-links>a. 39×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 129×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 73×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 76×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 119×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 94×20 · global-footer",
+            "touch div.>div.global-footer-links>a. 92×20 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 74×20 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 72×20 · global-footer",
+            "touch div.global-footer-bottom>div.global-footer-legal>a. 73×20 · global-footer"
+          ]
+        }
+      },
+      "pic": "jncostech.com-pc-1798286141984.jpg",
+      "host": "jncostech.com"
+    }
+  ],
+  "sostlabs.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          180,
+          34,
+          "0px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 6,
+          "samples": [
+            "a.button.button-point 12px",
+            "a.button.button-ghost 12px",
+            "p 11px"
+          ],
+          "locations": [
+            "font div.hero-copy.reveal>div.button-row>a.button.button-point 12px · home-hero",
+            "font div.hero-copy.reveal>div.button-row>a.button.button-ghost 12px · home-hero",
+            "font div.home-project-card-copy>div.home-project-card-meta>p. 11px · section-block home-selected home-projects-section",
+            "font div.shell>div.home-projects-status>p. 11px · section-block home-selected home-projects-section",
+            "font div.shell.home-contact-inner>div.>p. 11px · home-contact-strip"
+          ]
+        }
+      },
+      "pic": "sostlabs.com-mobile-1798286142826.jpg",
+      "host": "sostlabs.com"
+    }
+  ],
+  "sostlabs.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          220,
+          34,
+          "0px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "a.header-action 146×22"
+          ],
+          "locations": [
+            "touch div.shell.header-inner>div.header-tools>a.header-action 146×22 · site-header"
+          ]
+        },
+        "font": {
+          "count": 7,
+          "samples": [
+            "a.button.button-point 12px",
+            "a.button.button-ghost 12px",
+            "p 11px"
+          ],
+          "locations": [
+            "font div.hero-copy.reveal>div.button-row>a.button.button-point 12px · home-hero",
+            "font div.hero-copy.reveal>div.button-row>a.button.button-ghost 12px · home-hero",
+            "font div.home-project-card-copy>div.home-project-card-meta>p. 11px · section-block home-selected home-projects-section",
+            "font div.shell>div.home-projects-status>p. 11px · section-block home-selected home-projects-section",
+            "font div.shell.home-contact-inner>div.>p. 11px · home-contact-strip"
+          ]
+        }
+      },
+      "pic": "sostlabs.com-pc-1798286142822.jpg",
+      "host": "sostlabs.com"
+    }
+  ],
+  "parkjaeyoung.me-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "button.pj-splash__skip 12px"
+          ],
+          "locations": [
+            "font body.home-page>div.pj-splash>button.pj-splash__skip 12px · "
+          ]
+        },
+        "touch": {
+          "count": 1,
+          "samples": [
+            "button 21×34"
+          ],
+          "locations": [
+            "touch main.portfolio-home>nav.portfolio-toolbar>button. 21×34 · portfolio-toolbar"
+          ]
+        }
+      },
+      "pic": "parkjaeyoung.me-mobile-1798286147514.jpg",
+      "host": "parkjaeyoung.me"
+    }
+  ],
+  "parkjaeyoung.me-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 1,
+          "samples": [
+            "button.pj-splash__skip 12px"
+          ],
+          "locations": [
+            "font body.home-page>div.pj-splash>button.pj-splash__skip 12px · "
+          ]
+        },
+        "touch": {
+          "count": 5,
+          "samples": [
+            "button.site-nav__trigger 21×40",
+            "a 21×40",
+            "a 21×40"
+          ],
+          "locations": [
+            "touch nav.site-nav>div.site-nav__group>button.site-nav__trigger 21×40 · site-nav",
+            "touch div.site-header__inner.shell>nav.site-nav>a. 21×40 · site-nav",
+            "touch main.portfolio-home>nav.portfolio-toolbar>button. 21×34 · portfolio-toolbar"
+          ]
+        }
+      },
+      "pic": "parkjaeyoung.me-pc-1798286147567.jpg",
+      "host": "parkjaeyoung.me"
+    }
+  ],
+  "jungwoljae.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "font": {
+          "count": 3,
+          "samples": [
+            "p.home-eyebrow 11px",
+            "p.home-season-note 12px",
+            "p.jw4-footer-bottom 11px"
+          ],
+          "locations": [
+            "font section.jw2-shell.jw2-home-hero>div.jw2-home-copy>p.home-eyebrow 11px · jw2-shell jw2-home-hero",
+            "font section.jw2-shell.jw2-home-hero>div.jw2-home-copy>p.home-season-note 12px · jw2-shell jw2-home-hero",
+            "font footer.jw2-footer>div.jw2-shell>p.jw4-footer-bottom 11px · jw2-footer"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "a 45×23",
+            "a 55×23",
+            "a 84×23"
+          ],
+          "locations": [
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 45×23 · jw4-footer-links",
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 55×23 · jw4-footer-links",
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 84×23 · jw4-footer-links"
+          ]
+        }
+      },
+      "pic": "jungwoljae.com-pc-1798286147794.jpg",
+      "host": "jungwoljae.com"
+    }
+  ],
+  "jungwoljae.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 15,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "a 12px"
+          ],
+          "locations": [
+            "font div.jw2-shell.jw2-header-inner>nav.jw2-nav>a. 12px · jw2-nav",
+            "font section.jw2-shell.jw2-home-hero>div.jw2-home-copy>p.home-eyebrow 11px · jw2-shell jw2-home-hero",
+            "font section.jw2-shell.jw2-home-hero>div.jw2-home-copy>p.home-season-note 12px · jw2-shell jw2-home-hero",
+            "font a.jw2-feature>div.>p. 12px · jw2-shell jw2-section",
+            "font footer.jw2-footer>div.jw2-shell>p.jw4-footer-bottom 11px · jw2-footer"
+          ]
+        },
+        "touch": {
+          "count": 3,
+          "samples": [
+            "a 45×23",
+            "a 55×23",
+            "a 84×23"
+          ],
+          "locations": [
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 45×23 · jw4-footer-links",
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 55×23 · jw4-footer-links",
+            "touch div.jw2-shell>nav.jw4-footer-links>a. 84×23 · jw4-footer-links"
+          ]
+        }
+      },
+      "pic": "jungwoljae.com-mobile-1798286147984.jpg",
+      "host": "jungwoljae.com"
+    }
+  ],
+  "myvbrand.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          74,
+          40,
+          "16px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 7,
+          "samples": [
+            "p.eyebrow.light 12px",
+            "p.footer-caption 12px",
+            "p 12px"
+          ],
+          "locations": [
+            "font div.container.hero-inner>div.hero-copy.centered-hero-copy>p.eyebrow.light 12px · hero home-hero centered-hero",
+            "font div.container.footer-main>div.footer-brand-column>p.footer-caption 12px · site-footer",
+            "font div.container.footer-company>div.footer-company-info>p. 12px · site-footer",
+            "font footer.site-footer>div.container.footer-bottom>p. 11px · site-footer",
+            "font div.container.footer-bottom>div.footer-legal-links>a. 11px · site-footer"
+          ]
+        },
+        "touch": {
+          "count": 11,
+          "samples": [
+            "a 46×22",
+            "a 64×22",
+            "a 39×22"
+          ],
+          "locations": [
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 46×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 64×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 39×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a.footer-shop-link 54×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 70×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 47×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 94×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 67×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 86×22 · site-footer",
+            "touch div.container.footer-bottom>div.footer-legal-links>a. 81×19 · site-footer"
+          ]
+        }
+      },
+      "pic": "myvbrand.com-mobile-1798286149140.jpg",
+      "host": "myvbrand.com"
+    }
+  ],
+  "myvbrand.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          74,
+          40,
+          "17px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 18,
+          "samples": [
+            "a 45×22",
+            "a 64×22",
+            "a.nav-link-button.shop-link 50×22"
+          ],
+          "locations": [
+            "touch div.header-actions>nav.desktop-nav>a. 45×22 · desktop-nav",
+            "touch div.header-actions>nav.desktop-nav>a. 64×22 · desktop-nav",
+            "touch div.header-actions>nav.desktop-nav>a.nav-link-button.shop-link 50×22 · desktop-nav",
+            "touch div.header-actions>nav.desktop-nav>a. 38×22 · desktop-nav",
+            "touch div.header-actions>nav.desktop-nav>a. 85×22 · desktop-nav",
+            "touch div.header-actions>div.language-switch>button.lang-button.is-active 18×28 · site-header",
+            "touch div.header-actions>div.language-switch>button.lang-button 18×28 · site-header",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 46×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 64×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 39×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a.footer-shop-link 54×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 70×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group>a. 47×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 94×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 67×22 · site-footer",
+            "touch div.footer-nav-grid>div.footer-nav-group.footer-contact-group>a. 86×22 · site-footer",
+            "touch div.container.footer-bottom>div.footer-legal-links>a. 81×19 · site-footer"
+          ]
+        },
+        "font": {
+          "count": 7,
+          "samples": [
+            "p.eyebrow.light 12px",
+            "p.footer-caption 12px",
+            "p 12px"
+          ],
+          "locations": [
+            "font div.container.hero-inner>div.hero-copy.centered-hero-copy>p.eyebrow.light 12px · hero home-hero centered-hero",
+            "font div.container.footer-main>div.footer-brand-column>p.footer-caption 12px · site-footer",
+            "font div.container.footer-company>div.footer-company-info>p. 12px · site-footer",
+            "font footer.site-footer>div.container.footer-bottom>p. 11px · site-footer",
+            "font div.container.footer-bottom>div.footer-legal-links>a. 11px · site-footer"
+          ]
+        }
+      },
+      "pic": "myvbrand.com-pc-1798286149214.jpg",
+      "host": "myvbrand.com"
+    }
+  ],
+  "kaisuncell.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 10,
+          "samples": [
+            "a 164×18",
+            "a 164×18",
+            "a 164×18"
+          ],
+          "locations": [
+            "touch div.footer-top>nav.footer-nav>a. 164×18 · footer-nav",
+            "touch div.footer-bottom>nav.footer-legal>a. 80×19 · footer-legal",
+            "touch div.footer-bottom>nav.footer-legal>a. 40×19 · footer-legal",
+            "touch div.footer-bottom>nav.footer-legal>a. 96×19 · footer-legal"
+          ]
+        },
+        "font": {
+          "count": 10,
+          "samples": [
+            "a 12px",
+            "a 12px",
+            "a 12px"
+          ],
+          "locations": [
+            "font div.footer-top>nav.footer-nav>a. 12px · footer-nav",
+            "font div.footer-bottom>nav.footer-legal>a. 12px · footer-legal"
+          ]
+        }
+      },
+      "pic": "kaisuncell.com-mobile-1798286153101.jpg",
+      "host": "kaisuncell.com"
+    }
+  ],
+  "kaisuncell.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 16,
+          "samples": [
+            "a 49×21",
+            "a 96×21",
+            "a 80×21"
+          ],
+          "locations": [
+            "touch div.container.header-inner>nav.nav>a. 49×21 · nav",
+            "touch div.container.header-inner>nav.nav>a. 96×21 · nav",
+            "touch div.container.header-inner>nav.nav>a. 80×21 · nav",
+            "touch div.container.header-inner>nav.nav>a. 71×21 · nav",
+            "touch div.container.header-inner>nav.nav>a. 113×21 · nav",
+            "touch div.container.header-inner>nav.nav>a. 69×21 · nav",
+            "touch div.footer-top>nav.footer-nav>a. 193×18 · footer-nav",
+            "touch div.footer-bottom>nav.footer-legal>a. 80×19 · footer-legal",
+            "touch div.footer-bottom>nav.footer-legal>a. 40×19 · footer-legal",
+            "touch div.footer-bottom>nav.footer-legal>a. 96×19 · footer-legal"
+          ]
+        },
+        "font": {
+          "count": 11,
+          "samples": [
+            "button.language-trigger 12px",
+            "a 12px",
+            "a 12px"
+          ],
+          "locations": [
+            "font div.container.header-inner>div.language-switcher>button.language-trigger 12px · site-header header-over-hero",
+            "font div.footer-top>nav.footer-nav>a. 12px · footer-nav",
+            "font div.footer-bottom>nav.footer-legal>a. 12px · footer-legal"
+          ]
+        }
+      },
+      "pic": "kaisuncell.com-pc-1798286153144.jpg",
+      "host": "kaisuncell.com"
+    }
+  ],
+  "clrx.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 72×20",
+            "a 64×20",
+            "a.lang.globe-lang 42×20"
+          ],
+          "locations": [
+            "touch div.header-inner>nav.desktop-nav>a. 72×20 · desktop-nav",
+            "touch div.header-inner>nav.desktop-nav>a. 64×20 · desktop-nav",
+            "touch div.header-inner>div.header-side>a.lang.globe-lang 42×20 · site-header",
+            "touch div.footer-bottom>div.footer-legal>a. 80×19 · site-footer",
+            "touch div.footer-bottom>div.footer-legal>a. 40×19 · site-footer",
+            "touch div.footer-bottom>div.footer-legal>a. 90×19 · site-footer"
+          ]
+        },
+        "font": {
+          "count": 17,
+          "samples": [
+            "a.lang.globe-lang 12px",
+            "a.link-arrow 12px",
+            "a.link-arrow 12px"
+          ],
+          "locations": [
+            "font div.header-inner>div.header-side>a.lang.globe-lang 12px · site-header",
+            "font div.container.hero-content>div.hero-copy>a.link-arrow 12px · hero",
+            "font div.container.home-split>div.clrx-reveal.clrx-visible>a.link-arrow 12px · home-section home-about",
+            "font section.home-section.home-products>div.container>p.science-disclaimer 12px · home-section home-products",
+            "font section.home-section.home-products>div.container>a.link-arrow 12px · home-section home-products",
+            "font section.rp-section.rp-compact>div.container>p.rp-note 12px · rp-section rp-compact",
+            "font div.container>div.rp-actions>a.link-arrow 12px · rp-section rp-compact",
+            "font div.footer-top>nav.footer-nav>a. 11px · footer-nav",
+            "font div.container>div.footer-info>a. 12px · site-footer",
+            "font div.footer-bottom>span.>a. 11px · site-footer",
+            "font div.footer-bottom>div.footer-legal>a. 12px · site-footer"
+          ]
+        }
+      },
+      "pic": "clrx.co.kr-pc-1798286153526.jpg",
+      "host": "clrx.co.kr"
+    }
+  ],
+  "clrx.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "font": {
+          "count": 19,
+          "samples": [
+            "p.desc 11.79px",
+            "a.link-arrow 11px",
+            "p.science-disclaimer 12px"
+          ],
+          "locations": [
+            "font div.container.hero-content>div.hero-copy>p.desc 11.79px · hero",
+            "font div.container.hero-content>div.hero-copy>a.link-arrow 11px · hero",
+            "font section.home-section.home-products>div.container>p.science-disclaimer 12px · home-section home-products",
+            "font section.home-section.home-products>div.container>a.link-arrow 11px · home-section home-products",
+            "font article.rp-card>div.rp-card-body>a. 12px · rp-section rp-compact",
+            "font section.rp-section.rp-compact>div.container>p.rp-note 11px · rp-section rp-compact",
+            "font div.container>div.rp-actions>a.link-arrow 11px · rp-section rp-compact",
+            "font div.footer-top>nav.footer-nav>a. 11px · footer-nav",
+            "font div.container>div.footer-info>a. 12px · site-footer",
+            "font div.footer-bottom>span.>a. 11px · site-footer",
+            "font div.footer-bottom>div.footer-legal>a. 11px · site-footer"
+          ]
+        },
+        "touch": {
+          "count": 8,
+          "samples": [
+            "a 66×15",
+            "a 88×15",
+            "a 73×15"
+          ],
+          "locations": [
+            "touch div.footer-top>nav.footer-nav>a. 66×15 · footer-nav",
+            "touch div.footer-top>nav.footer-nav>a. 88×15 · footer-nav",
+            "touch div.footer-top>nav.footer-nav>a. 73×15 · footer-nav",
+            "touch div.footer-top>nav.footer-nav>a. 55×15 · footer-nav",
+            "touch div.footer-top>nav.footer-nav>a. 65×15 · footer-nav",
+            "touch div.footer-bottom>div.footer-legal>a. 80×18 · site-footer",
+            "touch div.footer-bottom>div.footer-legal>a. 40×18 · site-footer",
+            "touch div.footer-bottom>div.footer-legal>a. 90×18 · site-footer"
+          ]
+        }
+      },
+      "pic": "clrx.co.kr-mobile-1798286153744.jpg",
+      "host": "clrx.co.kr"
+    }
+  ],
+  "cfinder.co.kr-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          132,
+          33,
+          "20.8px",
+          "none"
+        ]
+      },
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 47×20",
+            "a 58×20",
+            "a 47×20"
+          ],
+          "locations": [
+            "touch div.cf-company-footer-top>nav.>a. 47×20 · ",
+            "touch div.cf-company-footer-top>nav.>a. 58×20 · ",
+            "touch div.cf-company-footer-top>nav.>a. 80×20 · ",
+            "touch div.cf-company-footer-info>div.cf-company-footer-line>a. 170×20 · cf-company-footer"
+          ]
+        }
+      },
+      "pic": "cfinder.co.kr-mobile-1798286155017.jpg",
+      "host": "cfinder.co.kr"
+    }
+  ],
+  "cfinder.co.kr-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {
+        ".site-header .brand": [
+          152,
+          38,
+          "20.8px",
+          "none"
+        ]
+      },
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 6,
+          "samples": [
+            "a 52×21",
+            "a 64×21",
+            "a 52×21"
+          ],
+          "locations": [
+            "touch div.cf-company-footer-top>nav.>a. 52×21 · ",
+            "touch div.cf-company-footer-top>nav.>a. 64×21 · ",
+            "touch div.cf-company-footer-top>nav.>a. 88×21 · ",
+            "touch div.cf-company-footer-info>div.cf-company-footer-line>a. 153×23 · cf-company-footer"
+          ]
+        }
+      },
+      "pic": "cfinder.co.kr-pc-1798286155021.jpg",
+      "host": "cfinder.co.kr"
+    }
+  ],
+  "ninestock.cloud-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "input 20×20"
+          ],
+          "locations": [
+            "touch section.auth-clean>label.auth-consent>input. 20×20 · auth-clean"
+          ]
+        },
+        "font": {
+          "count": 3,
+          "samples": [
+            "p.auth-local 12px",
+            "button 12px",
+            "p 11px"
+          ],
+          "locations": [
+            "font div.auth-stage>section.auth-clean>p.auth-local 12px · auth-clean",
+            "font div.auth-stage>div.auth-legal>button. 12px · ",
+            "font div.auth-stage>div.auth-legal>p. 11px · "
+          ]
+        }
+      },
+      "pic": "ninestock.cloud-pc-1798286159072.jpg",
+      "host": "ninestock.cloud"
+    }
+  ],
+  "ninestock.cloud-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 1,
+          "samples": [
+            "input 20×20"
+          ],
+          "locations": [
+            "touch section.auth-clean>label.auth-consent>input. 20×20 · auth-clean"
+          ]
+        },
+        "font": {
+          "count": 3,
+          "samples": [
+            "p.auth-local 12.5px",
+            "button 12.5px",
+            "p 11.5px"
+          ],
+          "locations": [
+            "font div.auth-stage>section.auth-clean>p.auth-local 12.5px · auth-clean",
+            "font div.auth-stage>div.auth-legal>button. 12.5px · ",
+            "font div.auth-stage>div.auth-legal>p. 11.5px · "
+          ]
+        }
+      },
+      "pic": "ninestock.cloud-mobile-1798286159108.jpg",
+      "host": "ninestock.cloud"
+    }
+  ],
+  "forzaeleven.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 25,
+          "samples": [
+            "a.fe-site-brand 145×18",
+            "a 51×19",
+            "a 51×19"
+          ],
+          "locations": [
+            "touch body.home-page>header.fe-site-header>a.fe-site-brand 145×18 · fe-site-header",
+            "touch section.portal-panel>div.heading>a. 51×19 · portal-panel",
+            "touch section.portal-panel>div.heading>a. 60×19 · portal-panel",
+            "touch div.filters>div.countries>button. 21×40 · portal-panel",
+            "touch div.fe-footer-grid>div.fe-footer-brand>a. 300×21 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 42×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 32×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 66×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 45×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 79×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 21×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 58×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 55×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 68×18 · fe-footer",
+            "touch footer.fe-footer>div.fe-footer-bottom>a.fe-top-link 31×17 · fe-footer"
+          ]
+        },
+        "font": {
+          "count": 32,
+          "samples": [
+            "a.play 12px",
+            "a 12px",
+            "button 12px"
+          ],
+          "locations": [
+            "font div.copy>div.actions>a.play 12px · hero",
+            "font div.copy>div.actions>a. 12px · hero",
+            "font div.controls>div.bars>button. 12px · hero",
+            "font section.hero>div.controls>button.pause 12px · hero",
+            "font main.portal-main>nav.portal-quick>a. 12px · portal-quick",
+            "font section.portal-panel>div.heading>a. 12px · portal-panel",
+            "font section.portal-panel>div.clubs>a. 12px · portal-panel",
+            "font section.portal-panel>div.world-actions>a. 12px · portal-panel",
+            "font div.fe-footer-grid>div.fe-footer-brand>p. 12px · fe-footer",
+            "font div.fe-footer-grid>div.fe-footer-brand>a.fe-footer-play 12px · fe-footer",
+            "font footer.fe-footer>div.fe-footer-bottom>a.fe-top-link 11px · fe-footer"
+          ]
+        }
+      },
+      "pic": "forzaeleven.com-mobile-1798286159262.jpg",
+      "host": "forzaeleven.com"
+    }
+  ],
+  "forzaeleven.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 25,
+          "samples": [
+            "a.fe-site-brand 173×22",
+            "a 51×19",
+            "a 51×19"
+          ],
+          "locations": [
+            "touch body.home-page>header.fe-site-header>a.fe-site-brand 173×22 · fe-site-header",
+            "touch section.portal-panel>div.heading>a. 51×19 · portal-panel",
+            "touch section.portal-panel>div.heading>a. 60×19 · portal-panel",
+            "touch div.filters>div.countries>button. 21×40 · portal-panel",
+            "touch div.fe-footer-grid>div.fe-footer-brand>a. 282×21 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 42×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 32×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 66×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 45×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 79×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 21×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 58×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 55×18 · fe-footer",
+            "touch div.fe-footer-grid>div.>a. 68×18 · fe-footer",
+            "touch footer.fe-footer>div.fe-footer-bottom>a.fe-top-link 31×17 · fe-footer"
+          ]
+        },
+        "font": {
+          "count": 21,
+          "samples": [
+            "button 11px",
+            "button 11px",
+            "button 11px"
+          ],
+          "locations": [
+            "font div.controls>div.bars>button. 11px · hero",
+            "font section.portal-panel>div.heading>a. 12px · portal-panel",
+            "font section.portal-panel>div.clubs>a. 12px · portal-panel",
+            "font div.fe-footer-grid>div.fe-footer-brand>p. 12px · fe-footer",
+            "font div.fe-footer-grid>div.fe-footer-brand>a.fe-footer-play 12px · fe-footer",
+            "font footer.fe-footer>div.fe-footer-bottom>a.fe-top-link 11px · fe-footer"
+          ]
+        }
+      },
+      "pic": "forzaeleven.com-pc-1798286159470.jpg",
+      "host": "forzaeleven.com"
+    }
+  ],
+  "www.privionlidar.com-mobile": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        393,
+        393
+      ],
+      "issues": {
+        "touch": {
+          "count": 12,
+          "samples": [
+            "a.pv-logo 118×22",
+            "a.pv-header-icon 22×22",
+            "a 160×15"
+          ],
+          "locations": [
+            "touch header.pv-header>div.pv-header-inner>a.pv-logo 118×22 · pv-header",
+            "touch div.pv-header-inner>div.pv-header-right>a.pv-header-icon 22×22 · pv-header",
+            "touch div.pv-footer-right>nav.pv-footer-sitemap>a. 160×15 · pv-footer-sitemap"
+          ]
+        },
+        "font": {
+          "count": 2,
+          "samples": [
+            "p.pv-feature-kicker 12px",
+            "p.pv-copy 12px"
+          ],
+          "locations": [
+            "font div.pv-container>div.pv-home-feature-heading>p.pv-feature-kicker 12px · pv-home-feature pv-feature-static",
+            "font div.pv-footer-inner>div.pv-footer-right>p.pv-copy 12px · pv-footer"
+          ]
+        }
+      },
+      "pic": "www.privionlidar.com-mobile-1798286161555.jpg",
+      "host": "www.privionlidar.com"
+    }
+  ],
+  "www.privionlidar.com-pc": [
+    {
+      "stamp": "2026-12-26T11:54:59.866Z",
+      "homeStyle": false,
+      "focusChecks": {},
+      "width": [
+        1440,
+        1440
+      ],
+      "issues": {
+        "touch": {
+          "count": 12,
+          "samples": [
+            "a 112×18",
+            "a.pv-header-icon 22×22",
+            "a 139×15"
+          ],
+          "locations": [
+            "touch nav.pv-nav>div.pv-nav-item>a. 112×18 · pv-nav",
+            "touch div.pv-header-inner>div.pv-header-right>a.pv-header-icon 22×22 · pv-header",
+            "touch div.pv-footer-right>nav.pv-footer-sitemap>a. 139×15 · pv-footer-sitemap"
+          ]
+        },
+        "font": {
+          "count": 2,
+          "samples": [
+            "p.pv-feature-kicker 12px",
+            "p.pv-copy 12px"
+          ],
+          "locations": [
+            "font div.pv-container>div.pv-home-feature-heading>p.pv-feature-kicker 12px · pv-home-feature pv-feature-static",
+            "font div.pv-footer-inner>div.pv-footer-right>p.pv-copy 12px · pv-footer"
+          ]
+        }
+      },
+      "pic": "www.privionlidar.com-pc-1798286161840.jpg",
+      "host": "www.privionlidar.com"
     }
   ]
 }
