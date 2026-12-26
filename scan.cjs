@@ -4,7 +4,7 @@ function inspect(){
  const found={}
  function add(key,el,value){
    const path=[el.parentElement?.parentElement,el.parentElement,el].filter(Boolean).map(x=>x.localName+"."+Array.from(x.classList).slice(0,2).join(".")).join(">")
-   const detail=key+" "+path+" "+value
+   const detail=key+" "+path+" "+value+" · "+(el.closest("section,nav,footer,header")?.className||"").toString().slice(0,65)
    const row=found[key]??={count:0,samples:[]}
    row.count++
    row.locations??=[];if(!row.locations.includes(detail)&&row.locations.length<40)row.locations.push(detail)
@@ -54,6 +54,17 @@ async function run(){
     if(/Just a moment|Access denied|Attention Required/i.test(await page.title())||!await page.locator('body').evaluate(b=>!!(b.innerText.trim()||b.querySelector('canvas,img,video'))))throw Error('화면 확인 불가')
     const issues=await page.evaluate(inspect)
     row.homeStyle=await page.evaluate(()=>[...document.querySelectorAll('style')].some(s=>s.id==='home-usability'||s.textContent.includes('bramer-roller-controls')&&s.textContent.includes('bramer-help-link-button')))
+    row.focusChecks=await page.evaluate(()=>{
+     const checks={}
+     for(const selector of ['.home-feature-grid:not(.compact-categories)','.relim-index button','.home-feature-grid.compact-categories','.site-header .brand','.ptg-site-header__menu','.orv-quick-action']){
+      const el=document.querySelector(selector)
+      if(el){
+       const s=getComputedStyle(el)
+       checks[selector]=[el.offsetWidth,el.offsetHeight,s.fontSize,s.gridTemplateColumns]
+      }
+     }
+     return checks
+    })
     row.width=await page.evaluate(()=>[innerWidth,document.documentElement.scrollWidth])
     const pic=key+'-'+Date.now()+'.jpg'
     await page.screenshot({path:'ux/'+pic,quality:72,animations:'disabled',timeout:12000})
