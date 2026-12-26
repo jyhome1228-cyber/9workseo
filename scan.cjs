@@ -77,6 +77,16 @@ async function run(){
    console.log(key,row.error||Object.keys(row.issues).length)
   }
  }
- try{await Promise.all(Array.from({length:6},worker));fs.writeFileSync(file,JSON.stringify(history,null,2))}finally{await browser.close()}
+ try{await Promise.all(Array.from({length:6},worker));fs.writeFileSync(file,JSON.stringify(history,null,2))
+  if(process.env.GITHUB_STEP_SUMMARY){
+   const total=r=>!r||r.error?'—':Object.values(r.issues).reduce((sum,item)=>sum+item.count,0)
+   const lines=['## 홈페이지 UI 진단','', '기기별 감지 건수 합계입니다. 동일 요소가 여러 항목에 포함될 수 있습니다.','','| 도메인 및 기기 | 직전 | 현재 | 가로 넘침 |','|---|---:|---:|---:|']
+   for(const key of Object.keys(history).sort()){
+    const [r,prev]=history[key]
+    if(r.stamp!==stamp)continue
+    lines.push('| '+key+' | '+total(prev)+' | '+(r.error?'검사 실패':total(r))+' | '+(r.width?Math.max(0,r.width[1]-r.width[0])+'px':'—')+' |')
+   }
+   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n')
+  }}finally{await browser.close()}
 }
 run()
