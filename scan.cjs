@@ -38,7 +38,14 @@ async function run(){
  async function worker(){
   while(jobs.length){
    const {mode,url}=jobs.shift(), key=new URL(url).hostname+'-'+mode
-   const ctx=await browser.newContext({...(mode==='mobile'?devices['Pixel 5']:{viewport:{width:1440,height:900}}),locale:'ko-KR',timezoneId:'Asia/Seoul',ignoreHTTPSErrors:!!process.env.LOCAL,deviceScaleFactor:1})
+   const ctx=await browser.newContext({...(mode==='mobile'?devices['Pixel 5']:{viewport:{width:1440,height:900}}),serviceWorkers:'block',locale:'ko-KR',timezoneId:'Asia/Seoul',ignoreHTTPSErrors:!!process.env.LOCAL,deviceScaleFactor:1})
+   // Keep automated visits read-only and avoid analytics or database traffic.
+   await ctx.route('**/*',route=>{
+    const req=route.request(), host=new URL(req.url()).hostname
+    if(!['GET','HEAD'].includes(req.method())||/(^|\.)(firestore\.googleapis\.com|firebaseio\.com|google-analytics\.com|googletagmanager\.com)$/.test(host))return route.abort()
+    return route.continue()
+   })
+   await ctx.routeWebSocket('**/*',ws=>ws.close())
    const page=await ctx.newPage(), row={stamp}
    try{
     const res=await page.goto(url,{waitUntil:'domcontentloaded',timeout:35000})
@@ -46,6 +53,8 @@ async function run(){
     await page.waitForTimeout(5000)
     if(/Just a moment|Access denied|Attention Required/i.test(await page.title())||!await page.locator('body').evaluate(b=>!!(b.innerText.trim()||b.querySelector('canvas,img,video'))))throw Error('화면 확인 불가')
     const issues=await page.evaluate(inspect)
+    row.homeStyle=await page.evaluate(()=>[...document.querySelectorAll('style')].some(s=>s.id==='home-usability'||s.textContent.includes('bramer-roller-controls')&&s.textContent.includes('bramer-help-link-button')))
+    row.width=await page.evaluate(()=>[innerWidth,document.documentElement.scrollWidth])
     const pic=key+'-'+Date.now()+'.jpg'
     await page.screenshot({path:'ux/'+pic,quality:72,animations:'disabled',timeout:12000})
     Object.assign(row,{issues,pic,host:new URL(page.url()).hostname})

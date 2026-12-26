@@ -1,0 +1,25 @@
+<!-- 티엔이 홈페이지 사용자 코드 하단에 삽입 -->
+<style>
+#tne-home-renewal .tne-home-slider-dot {
+  box-sizing: content-box !important;
+  height: 2px !important;
+  border-block: 12px solid transparent !important;
+  background-clip: content-box !important;
+  margin-block: -12px !important;
+}
+#tne-home-renewal .tne-home-slider-dot.is-active {background-clip:content-box!important}
+#tne-home-renewal :is(.tne-home-hero-eyebrow,.tne-home-hero-scroll,.tne-home-performance-label,.tne-home-label,.tne-home-capability-number,.tne-home-navigation-index,.tne-home-map-panel-kicker,.tne-home-map-panel-list-title,.tne-home-current-index,.tne-home-current-location){font-size:13px!important;line-height:1.45!important}
+@media(max-width:767px){
+  .inline_widget a:has(#inline_menu_alarm_badge),#inline_s_form_w202303064f9018aeaadef a.fixed_transform{min-width:24px!important;min-height:24px!important}
+}
+</style>
+<script>
+(()=>{
+ const label=()=>{
+  document.querySelector('#inline_menu_alarm_badge')?.closest('a')?.setAttribute('aria-label','전체 메뉴 열기')
+  document.querySelector('#inline_s_form_w202303064f9018aeaadef a.fixed_transform')?.setAttribute('aria-label','사이트 검색')
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',label,{once:true})
+ else label()
+})()
+</script>
