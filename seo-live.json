@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T12:23:03.495Z",
+  "checkedAt": "2026-12-28T03:03:10.972Z",
   "rows": {
     "9workscrm.cloud": {
       "homeStatus": 200,
@@ -16,54 +16,6 @@
       "restricted": true,
       "error": null,
       "excluded": true,
-      "liveVerified": true
-    },
-    "aesost.com": {
-      "homeStatus": 200,
-      "title": "에이소스트 AESOST | 패키지디자인 · 샘플 · 인쇄제작 · 교육",
-      "canonical": "https://aesost.com/",
-      "description": true,
-      "schema": 2,
-      "robotsMeta": "index,follow",
-      "verification": {
-        "naver-site-verification": true,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "restricted": false,
-      "error": null,
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 17,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
-      "liveVerified": true
-    },
-    "jncostech.com": {
-      "homeStatus": 200,
-      "title": "JN COS TECH | Cosmetic OEM ODM Manufacturer",
-      "canonical": "https://jncostech.com/",
-      "description": true,
-      "schema": 2,
-      "robotsMeta": "index,follow,max-image-preview:large",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "restricted": false,
-      "error": null,
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 12,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
       "liveVerified": true
     },
     "bdlab.me": {
@@ -85,6 +37,30 @@
       "sitemapFile": 200,
       "sitemapOK": true,
       "sitemapCount": 21,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "aesost.com": {
+      "homeStatus": 200,
+      "title": "에이소스트 AESOST | 패키지디자인 · 샘플 · 인쇄제작 · 교육",
+      "canonical": "https://aesost.com/",
+      "description": true,
+      "schema": 2,
+      "robotsMeta": "index,follow",
+      "verification": {
+        "naver-site-verification": true,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 17,
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
@@ -114,6 +90,30 @@
       "rolloutMarker": true,
       "liveVerified": true
     },
+    "jncostech.com": {
+      "homeStatus": 200,
+      "title": "JN COS TECH | Cosmetic OEM ODM Manufacturer",
+      "canonical": "https://jncostech.com/",
+      "description": true,
+      "schema": 2,
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": false,
+      "error": null,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 12,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
+      "liveVerified": true
+    },
     "parkjaeyoung.me": {
       "homeStatus": 200,
       "title": "박재영 | 디자이너·연구자·나인웍스 PARK JAEYOUNG",
@@ -136,6 +136,23 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
+      "liveVerified": true
+    },
+    "s2hcompany.co.kr": {
+      "homeStatus": 200,
+      "title": "S2H | Seller Operations",
+      "canonical": "",
+      "description": true,
+      "schema": 0,
+      "robotsMeta": "noindex,nofollow,noarchive,nosnippet",
+      "verification": {
+        "naver-site-verification": false,
+        "google-site-verification": false,
+        "msvalidate.01": false
+      },
+      "restricted": true,
+      "error": null,
+      "excluded": true,
       "liveVerified": true
     },
     "jungwoljae.com": {
@@ -162,21 +179,28 @@
       "rolloutMarker": true,
       "liveVerified": true
     },
-    "s2hcompany.co.kr": {
+    "myvbrand.com": {
       "homeStatus": 200,
-      "title": "S2H | Seller Operations",
-      "canonical": "",
+      "title": "마이브이 MYV | 가치소비 플랫폼 · 브이슈머 · 브이포인트",
+      "canonical": "https://myvbrand.com/",
       "description": true,
-      "schema": 0,
-      "robotsMeta": "noindex,nofollow,noarchive,nosnippet",
+      "schema": 1,
+      "robotsMeta": "index,follow,max-image-preview:large",
       "verification": {
         "naver-site-verification": false,
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "restricted": true,
+      "restricted": false,
       "error": null,
-      "excluded": true,
+      "robotsFile": 200,
+      "robotsOK": true,
+      "sitemapFile": 200,
+      "sitemapOK": true,
+      "sitemapCount": 48,
+      "llmsFile": 200,
+      "llmsOK": true,
+      "rolloutMarker": true,
       "liveVerified": true
     },
     "kaisuncell.com": {
@@ -227,28 +251,21 @@
       "rolloutMarker": true,
       "liveVerified": true
     },
-    "myvbrand.com": {
+    "gangmisister.com": {
       "homeStatus": 200,
-      "title": "마이브이 MYV | 가치소비 플랫폼 · 브이슈머 · 브이포인트",
-      "canonical": "https://myvbrand.com/",
+      "title": "건강미 세미나 | 에스테틱 실무 교육",
+      "canonical": "https://gangmisister.com/",
       "description": true,
       "schema": 1,
-      "robotsMeta": "index,follow,max-image-preview:large",
+      "robotsMeta": "noindex,nofollow",
       "verification": {
         "naver-site-verification": false,
         "google-site-verification": false,
         "msvalidate.01": false
       },
-      "restricted": false,
+      "restricted": true,
       "error": null,
-      "robotsFile": 200,
-      "robotsOK": true,
-      "sitemapFile": 200,
-      "sitemapOK": true,
-      "sitemapCount": 48,
-      "llmsFile": 200,
-      "llmsOK": true,
-      "rolloutMarker": true,
+      "excluded": true,
       "liveVerified": true
     },
     "cfinder.co.kr": {
@@ -273,23 +290,6 @@
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
-      "liveVerified": true
-    },
-    "gangmisister.com": {
-      "homeStatus": 200,
-      "title": "건강미 세미나 | 에스테틱 실무 교육",
-      "canonical": "https://gangmisister.com/",
-      "description": true,
-      "schema": 1,
-      "robotsMeta": "noindex,nofollow",
-      "verification": {
-        "naver-site-verification": false,
-        "google-site-verification": false,
-        "msvalidate.01": false
-      },
-      "restricted": true,
-      "error": null,
-      "excluded": true,
       "liveVerified": true
     },
     "ci-terracle.com": {
@@ -351,7 +351,7 @@
       "robotsOK": true,
       "sitemapFile": 200,
       "sitemapOK": true,
-      "sitemapCount": 13,
+      "sitemapCount": 15,
       "llmsFile": 200,
       "llmsOK": true,
       "rolloutMarker": true,
