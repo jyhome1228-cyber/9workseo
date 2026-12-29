@@ -1,0 +1,221 @@
+[
+  {
+    "date": "2026-12-29",
+    "method": "ChatGPT 웹 검색 도구 · 질의별 반환 웹 문서 최대 10건",
+    "note": "브랜드명 대조군은 비브랜드 집계에서 제외. 독립 ChatGPT 생성 답변의 추천 및 공식 URL 인용은 이번 측정에서 미측정.",
+    "keywords": [
+      {
+        "keyword": "브랜딩 잘하는 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "브랜드 디자인 에이전시 추천 한국",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "인천 브랜딩 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": true,
+        "urls": [
+          "https://9works.kr/291/"
+        ],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "중소기업 브랜딩 전문 회사 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "스타트업 브랜드 디자인 회사 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "패키지 디자인 전문 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "화장품 패키지 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "식품 패키지 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "홈페이지 제작 디자인 에이전시 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "브랜딩 홈페이지 제작 함께 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "상세페이지 디자인 전문 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "IR 디자인 전문 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "숙박업 브랜딩 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "기업 CI BI 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 9,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "제품 3D 렌더링 디자인 업체 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "인천 디자인 회사 추천",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "인천 브랜딩 패키지 웹사이트 제작 디자인 에이전시",
+        "control": false,
+        "sourceCount": 10,
+        "web": true,
+        "urls": [
+          "https://9works.kr/504/"
+        ],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "검단 브랜드 디자인 스튜디오",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "인천 서구 패키지 디자인 회사",
+        "control": false,
+        "sourceCount": 10,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "브랜딩 패키지 웹사이트 제작 통합 디자인 에이전시",
+        "control": false,
+        "sourceCount": 10,
+        "web": true,
+        "urls": [
+          "https://9works.kr/504/"
+        ],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "비즈니스모델 고도화 디자인 에이전시",
+        "control": false,
+        "sourceCount": 9,
+        "web": false,
+        "urls": [],
+        "cited": null,
+        "answerUrl": null
+      },
+      {
+        "keyword": "나인웍스 디자인 업체 포트폴리오",
+        "control": true,
+        "sourceCount": 10,
+        "web": true,
+        "urls": [
+          "https://9works.kr/291/",
+          "https://9works.kr/about.html",
+          "https://9works.kr/",
+          "https://9works.kr/ability.html",
+          "https://9works.kr/504/",
+          "https://9works.kr/designer.html",
+          "https://9works.kr/contact.html"
+        ],
+        "cited": null,
+        "answerUrl": null
+      }
+    ]
+  }
+]
