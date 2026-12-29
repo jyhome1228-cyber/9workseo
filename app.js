@@ -164,12 +164,13 @@ fetch('terracle-weekly.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{tcRo
 let nwWeeklyRows=null;
 function nwWeeklyPanel(){
   if(!nwWeeklyRows?.length)return panel('나인웍스 주간 AI 검색 및 인용',nwWeeklyRows===null?'기록을 불러오는 중입니다.':'주간 기록을 불러오지 못했습니다.');
+  const card=(name,value,desc)=>'<article class="kpi"><span class="name">'+esc(name)+'</span><strong class="amount">'+esc(value)+'</strong><small>'+esc(desc)+'</small></article>';
   const fields=['web','cited'],measured=(rows,key)=>rows.filter(k=>!k.control&&typeof k[key]==='boolean'),rate=(rows,key)=>{const m=measured(rows,key),n=m.filter(k=>k[key]).length;return m.length?n+'/'+m.length+' ('+(100*n/m.length).toFixed(1)+'%)':'미측정'};
   const status=(v,key)=>v==null?'미측정':v?(key==='cited'?'인용':'발견'):(key==='cited'?'미인용':'미발견');
   const table=(headers,rows)=>'<div class="table-wrap"><table><thead><tr>'+headers.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+esc(String(x??'미측정'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
   const newest=nwWeeklyRows[0],data=newest.keywords||[];
   let b='<p class="hint">고정 질의 22개 중 비브랜드 21개를 주간 비율에 사용합니다. ChatGPT 웹 검색에서 공식 도메인이 반환된 비율과 독립 생성 AI 답변에서 공식 URL을 인용한 비율은 별도 지표입니다. 미측정은 0%가 아닙니다.</p>';
-  b+='<div class="kpis">'+kpi('공식 검색 출처 발견',rate(data,'web'),'비브랜드 질의')+kpi('독립 AI 답변 인용률',rate(data,'cited'),'실제 인용 확인 표본만')+kpi('브랜드 대조군',status(data.find(k=>k.control)?.web,'web'),'비율 집계 제외')+kpi('최근 측정일',newest.date,'한국 시간 기준')+'</div>';
+  b+='<div class="kpis">'+card('공식 검색 출처 발견',rate(data,'web'),'비브랜드 질의')+card('독립 AI 답변 인용률',rate(data,'cited'),'실제 인용 확인 표본만')+card('브랜드 대조군',status(data.find(k=>k.control)?.web,'web'),'비율 집계 제외')+card('최근 측정일',newest.date,'한국 시간 기준')+'</div>';
   b+='<h3>주간 추이</h3>'+table(['측정일','검색 출처 발견','독립 AI 답변 인용'],nwWeeklyRows.map(w=>[w.date,...fields.map(k=>rate(w.keywords||[],k))]));
   for(const [i,w] of nwWeeklyRows.slice(0,12).entries()){
     b+='<details '+(i===0?'open':'')+'><summary>'+esc(w.date)+' · 키워드별 결과</summary><p class="hint">'+esc(w.method||'')+' '+esc(w.note||'')+'</p>'+table(['검색 질의','반환 문서 수','공식 출처 발견','확인된 공식 URL','AI 답변 인용','답변 근거'],(w.keywords||[]).map(k=>[k.keyword+(k.control?' (대조군)':''),k.sourceCount,status(k.web,'web'),(k.urls||[]).join(' · ')||'—',status(k.cited,'cited'),k.answerUrl||'—']))+'</details>';
