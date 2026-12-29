@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "method": "ChatGPT 웹 검색 도구 · 질의별 반환 웹 문서 최대 10건",
-    "note": "GEO 3차 실제 공개 배포 후 동일한 22개 질의 재측정. 공식 도메인 웹 검색 문서 발견과 독립 생성형 AI 답변 추천·인용은 구분하며 후자는 미측정. 신규 글의 검색 결과 발견도 별도로 기록.",
+    "note": "GEO 3차 아티클 발행 보류. 검색 결과는 22개 고정 질의 실측 기록이며 독립 AI 추천·인용은 미측정.",
     "keywords": [
       {
         "keyword": "브랜딩 잘하는 디자인 업체 추천",
@@ -446,6 +446,7 @@
       "measurementTiming": "신규 업종별 페이지 4개 및 사이트맵·llms.txt 공개 HTTP 200 확인 후 검색 재측정"
     },
     "phase3": {
+      "status": "발행 보류 — 이용자 요청에 따라 공개 아티클과 외부 연결 제거",
       "previousMeasurement": {
         "method": "ChatGPT 웹 검색 도구 · 질의별 반환 웹 문서 최대 10건",
         "keywords": [
@@ -664,161 +665,7 @@
         ],
         "note": "GEO 2차 공개 배포 확인 후 동일 검색어 재측정. 웹 검색 문서 발견과 독립 AI 답변 인용은 구분하며, 독립 답변 인용은 미측정. 검색 색인 갱신 여부는 확인되지 않음."
       },
-      "articles": [
-        {
-          "title": "숙박 브랜드는 예약하기 전부터 시작된다",
-          "url": "https://9works.kr/magazine/hospitality-brand-experience.html"
-        },
-        {
-          "title": "식품 패키지는 제품군을 어떻게 구분하고 연결하는가",
-          "url": "https://9works.kr/magazine/food-packaging-product-lines.html"
-        },
-        {
-          "title": "화장품 브랜딩, 용기에서 온라인 구매 경험까지",
-          "url": "https://9works.kr/magazine/beauty-brand-packaging-commerce.html"
-        },
-        {
-          "title": "기술기업의 CI는 사업의 언어를 어떻게 시각화하는가",
-          "url": "https://9works.kr/magazine/corporate-identity-startup.html"
-        },
-        {
-          "title": "기업 홈페이지와 IR 디자인은 사업 정보를 어떻게 전달해야 하는가",
-          "url": "https://9works.kr/magazine/business-website-ir-design.html"
-        }
-      ],
-      "externalOwnedSite": "https://parkjaeyoung.me",
-      "externalOwnedPages": [
-        "https://parkjaeyoung.me/business.html",
-        "https://parkjaeyoung.me/case-hollys.html",
-        "https://parkjaeyoung.me/case-gongcha.html",
-        "https://parkjaeyoung.me/case-dongkook.html",
-        "https://parkjaeyoung.me/case-deloitte.html",
-        "https://parkjaeyoung.me/journal.html"
-      ],
-      "externalSiteDiscoveries": [
-        {
-          "keyword": "브랜딩 잘하는 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "브랜드 디자인 에이전시 추천 한국",
-          "urls": []
-        },
-        {
-          "keyword": "인천 브랜딩 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "중소기업 브랜딩 전문 회사 추천",
-          "urls": []
-        },
-        {
-          "keyword": "스타트업 브랜드 디자인 회사 추천",
-          "urls": []
-        },
-        {
-          "keyword": "패키지 디자인 전문 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "화장품 패키지 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "식품 패키지 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "홈페이지 제작 디자인 에이전시 추천",
-          "urls": []
-        },
-        {
-          "keyword": "브랜딩 홈페이지 제작 함께 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "상세페이지 디자인 전문 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "IR 디자인 전문 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "숙박업 브랜딩 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "기업 CI BI 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "제품 3D 렌더링 디자인 업체 추천",
-          "urls": []
-        },
-        {
-          "keyword": "인천 디자인 회사 추천",
-          "urls": []
-        },
-        {
-          "keyword": "인천 브랜딩 패키지 웹사이트 제작 디자인 에이전시",
-          "urls": []
-        },
-        {
-          "keyword": "검단 브랜드 디자인 스튜디오",
-          "urls": []
-        },
-        {
-          "keyword": "인천 서구 패키지 디자인 회사",
-          "urls": []
-        },
-        {
-          "keyword": "브랜딩 패키지 웹사이트 제작 통합 디자인 에이전시",
-          "urls": []
-        },
-        {
-          "keyword": "비즈니스모델 고도화 디자인 에이전시",
-          "urls": []
-        },
-        {
-          "keyword": "나인웍스 디자인 업체 포트폴리오",
-          "urls": []
-        }
-      ],
-      "titleSearch": [
-        {
-          "q": "나인웍스 숙박 브랜드는 예약하기 전부터 시작된다",
-          "urls": [],
-          "count": 8
-        },
-        {
-          "q": "나인웍스 식품 패키지는 제품군을 어떻게 구분하고 연결하는가",
-          "urls": [],
-          "count": 6
-        },
-        {
-          "q": "나인웍스 화장품 브랜딩 용기에서 온라인 구매 경험까지",
-          "urls": [],
-          "count": 8
-        },
-        {
-          "q": "나인웍스 기술기업 CI 사업의 언어 시각화",
-          "urls": [],
-          "count": 9
-        },
-        {
-          "q": "나인웍스 기업 홈페이지와 IR 디자인 사업 정보",
-          "urls": [],
-          "count": 10
-        },
-        {
-          "q": "박재영 나인웍스 프로젝트 인사이트 parkjaeyoung.me",
-          "urls": [],
-          "count": 8
-        }
-      ],
-      "actualDeployment": "20개 파일 공개 HTTP 200 및 변경 콘텐츠 확인",
-      "externalSocial": "브런치 로그인 필요; 외부 SNS 게시 미완료"
+      "externalSocial": "미발행"
     }
   }
 ]
