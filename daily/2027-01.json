@@ -1,4 +1,221 @@
 {
+  "2027-01-02": {
+    "s2h": {
+      "time": "08:50",
+      "note": "국내 일반 검색어 9개와 회사명 대조에서 공식 주소가 보이지 않았습니다. 홈과 벤더 추천·인스타 소싱 안내는 모두 HTTP 200입니다. 두 안내 페이지의 검색엔진별 색인 여부를 우선 점검하세요.",
+      "home": 200,
+      "robots": 200,
+      "sitemap": 102,
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q3": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q7": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q10": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q11": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        }
+      }
+    },
+    "terracle": {
+      "time": "08:50",
+      "note": "폐의류·폐섬유·폐PET와 영문·중문 6개에서 공식 주소가 확인됐습니다. 국내 ESG 협력기업 추천은 미발견입니다. 일반 검색 5개에 이전 도메인이 함께 보여 해당 주소의 리디렉션을 점검하세요.",
+      "home": 200,
+      "robots": 200,
+      "sitemap": 93,
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": "https://terracle.im/textile-recycling.html",
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": "https://terracle.im/",
+          "citation": null,
+          "legacy": [
+            "kr.terracle.im"
+          ]
+        },
+        "q3": {
+          "n": 10,
+          "url": "https://terracle.im/about.html",
+          "citation": null,
+          "legacy": [
+            "kr.terracle.im"
+          ]
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": "https://terracle.im/en/",
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": "https://terracle.im/en/",
+          "citation": null,
+          "legacy": [
+            "kr.terracle.im"
+          ]
+        },
+        "q7": {
+          "n": 10,
+          "url": "https://terracle.im/en-recruit.html",
+          "citation": null,
+          "legacy": [
+            "kr.terracle.im"
+          ]
+        },
+        "q8": {
+          "n": 10,
+          "url": "https://terracle.im/zh/",
+          "citation": null,
+          "legacy": [
+            "cn.terracle.im"
+          ]
+        },
+        "q9": {
+          "n": 10,
+          "url": "https://terracle.im/zh/",
+          "citation": null
+        },
+        "q10": {
+          "n": 10,
+          "url": "https://terracle.im/zh-recruit.html",
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": "https://terracle.im/",
+          "citation": null,
+          "legacy": [
+            "kr.terracle.im"
+          ]
+        }
+      }
+    },
+    "aminter": {
+      "time": "08:50",
+      "note": "한국어 일반 검색어 9개와 회사·브랜드명 대조 4개에서 공식 주소가 보이지 않았습니다. 4개 언어 사이트맵은 각 24건이며 RSS는 정상 응답했습니다. 콘텐츠 커머스와 아스크라 제품 2종의 색인부터 확인하세요.",
+      "home": 200,
+      "robots": 200,
+      "sitemap": 96,
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q3": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q7": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q8": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q9": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "dailyhabit": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "odebell": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "askra": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        }
+      }
+    }
+  },
   "2027-01-01": {
     "s2h": {
       "results": {
