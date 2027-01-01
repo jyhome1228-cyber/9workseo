@@ -4,6 +4,12 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
   const sites = ['s2h', 'terracle'];
   const domains = {s2h:'s2hcorp.com', terracle:'terracle.im'};
   const langs = {ko:'한국어', en:'영어', zh:'중국어'};
+  const priority = ['q1','q2'];
+  const consoles = [
+    ['구글 서치 콘솔','URL 검사','https://search.google.com/search-console/'],
+    ['네이버 서치어드바이저','문서 상태 확인','https://searchadvisor.naver.com/'],
+    ['빙 웹마스터 도구','URL 검사','https://www.bing.com/webmasters/']
+  ];
   const start = '2026-12';
   const today = () => new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Seoul'}).format(new Date());
   const previous = date => new Date(Date.parse(date+'T00:00:00Z')-86400000).toISOString().slice(0,10);
@@ -69,7 +75,9 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
   function queries(id,d) {
     const values=rows[d]?.[id]?.results;
     if (!values || !catalog) return [];
-    return Object.entries(catalog[id].keywords).map(([key,k])=>{
+    const entries=Object.entries(catalog[id].keywords)
+      .filter(([key,k])=>(id!=='s2h' || k.lang==='ko') && (!k.control || Object.hasOwn(values,key)));
+    return entries.map(([key,k])=>{
       const r=values[key] || {};
       const n=Number.isInteger(r.n) && r.n>0 && r.n<=10 ? r.n : 0;
       const url=n ? official(id,r.url) : '';
@@ -89,6 +97,15 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     const delta=same.reduce((sum,q)=>sum+Number(q.hit)-Number(prior.get(q.key).hit),0);
     const change=common ? '전일 공통 '+common+'개 · '+(delta ? (delta>0?'+':'')+delta+'개' : '변동 없음') : '전일 비교 자료 없음';
     return {list,hits,valid:valid.length,change,prior,percent:valid.length?Math.round(100*hits/valid.length):null};
+  }
+  // The original Dec 31 summary counted two retired, non-Korean searches.
+  function noteFor(id,d) {
+    const record=rows[d][id];
+    if (id==='s2h' && d==='2026-12-31') {
+      const s=stats(id,d);
+      return '국내 검색어 '+s.list.length+'개 중 '+s.valid+'개를 판정했습니다. 결과가 10건 미만인 '+(s.list.length-s.valid)+'개는 비교에서 제외했습니다.';
+    }
+    return record.note;
   }
   const rate = s => s.valid ? s.hits+' / '+s.valid : '미측정';
   const show = (v, suffix='') => v==null?'미확인':esc(v)+suffix;
@@ -115,14 +132,14 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     const open=active===id;
     if (!record) return '<div class="dr-card dr-missing"><b>'+name+'</b><p>이날은 기록이 없습니다.</p></div>';
     const s=stats(id,d);
-    const counts=Object.entries(langs).map(([code,label])=>{
+    const counts=Object.entries(langs).filter(([code])=>s.list.some(q=>q.lang===code)).map(([code,label])=>{
       const checked=s.list.filter(q=>q.lang===code && q.hit!==null);
       return '<span>'+label+' <b>'+(checked.length?checked.filter(q=>q.hit).length+'/'+checked.length:'—')+'</b></span>';
     });
     const unknown=s.list.length-s.valid;
     return '<button class="dr-card" data-dr-id="'+id+'" aria-pressed="'+open+'">'+
       '<span class="dr-row"><strong>'+name+'</strong><small>'+esc(d)+' · '+esc(record.time)+' KST</small></span>'+
-      '<span class="dr-count"><b>'+rate(s)+'</b> '+(s.percent==null?'':'<span>'+s.percent+'%</span>')+'<small>공식 주소 발견'+(unknown?' · 판정 보류 '+unknown+'개':'')+'</small></span>'+
+      '<span class="dr-count"><b>'+rate(s)+'</b> '+(s.percent==null?'':'<span>'+s.percent+'%</span>')+'<small>검색 표본 내 공식 주소 발견'+(unknown?' · 판정 보류 '+unknown+'개':'')+'</small></span>'+
       '<span class="dr-meter"><i style="width:'+(s.percent||0)+'%"></i></span>'+
       '<span class="dr-row"><span class="dr-langs">'+counts.join('')+'</span><small>'+s.change+'</small></span></button>';
   }
@@ -130,17 +147,18 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
   function details(id,d) {
     const spec=catalog[id], record=rows[d][id], s=stats(id,d);
     if (!record) return '';
-    const filtered=queries(id,d).filter(q=>language==='all' || q.lang===language);
-    const controls=select('language','언어',[['all','전체'],...Object.entries(langs)],language);
+    const filtered=queries(id,d).filter(q=>id==='s2h' || language==='all' || q.lang===language);
+    const controls=id==='s2h'?'':select('language','언어',[['all','전체'],...Object.entries(langs)],language);
     const issue=s.list.filter(q=>q.legacy.length).length;
     const check='<div class="dr-tech"><span>홈 HTTP <b>'+show(record.home)+'</b></span><span>robots.txt HTTP <b>'+show(record.robots)+'</b></span><span>사이트맵 <b>'+show(record.sitemap,'개 URL')+'</b></span>'+(issue?'<span>이전 도메인 발견 <b>'+issue+'개 검색어</b></span>':'')+'</div>';
-    const body='<p class="dr-note">'+esc(record.note)+'</p>'+check+
+    const body='<p class="dr-note">'+esc(noteFor(id,d))+'</p>'+check+
       '<div class="dr-list"><div class="dr-line dr-label"><span>검색어</span><span>표본</span><span>공식 주소 및 전일 변화</span><span>AI 인용</span></div>'+
       filtered.map(q=>{
         const prior=s.prior.get(q.key);
         const diff=prior?.n===10 && q.n===10 && prior.hit!==null && q.hit!==null && prior.hit!==q.hit;
         const target=official(id,q.target);
-        return '<div class="dr-line"><div class="dr-query"><small>'+esc(q.control?'회사명 포함':langs[q.lang])+'</small><span>'+esc(q.q)+(target?' '+link(target,'목표 페이지'):'')+'</span></div>'+
+        const focus=id==='s2h' && priority.includes(q.key);
+        return '<div class="dr-line'+(focus?' dr-focus':'')+'"><div class="dr-query"><small>'+esc(q.control?'회사명 포함':focus?'핵심':langs[q.lang])+'</small><span>'+esc(q.q)+(target?' '+link(target,'목표 페이지'):'')+'</span></div>'+
           '<span class="dr-size">'+(q.n?q.n+'건':'—')+'</span><div class="dr-result"><b class="'+(q.hit?'dr-hit':q.hit===false?'dr-miss':'')+'">'+status(q)+'</b>'+
           (diff?'<em>'+(q.hit?'신규':'이탈')+'</em>':'')+
           (q.url?link(q.url,q.url.replace(/^https?:\/\/[^/]+/,'')):'')+
@@ -149,6 +167,20 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       }).join('')+'</div>';
     const project=siteBy(spec.domain)?'<button class="text-btn" data-work="'+spec.domain+'">프로젝트 보기</button>':'';
     return panel(spec.name+' 검색어별 결과',body,'<div class="dr-tools">'+controls+project+'</div>');
+  }
+
+  function indexTools() {
+    const keywords=catalog.s2h.keywords;
+    const pages=[{q:'홈페이지',target:'https://s2hcorp.com/'},...priority.map(key=>keywords[key])];
+    const links=consoles.map(([name,tool,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer"><strong>'+name+'</strong><small>로그인 후 '+tool+'</small></a>').join('');
+    const targets=pages.map(q=>{
+      const url=official('s2h',q?.target);
+      return url?'<div><strong>'+esc(q.q)+'</strong>'+link(url,url)+'<button type="button" class="text-btn" data-dr-copy="'+esc(url)+'" aria-label="'+esc(q.q)+' 주소 복사">주소 복사</button></div>':'';
+    }).join('');
+    return panel('S2H 검색엔진별 색인 확인',
+      '<p class="dr-note">아래 도구에 로그인해 s2hcorp.com을 선택하고 검사할 주소를 입력하세요. 각 도구의 색인 결과는 이 공개 화면에 저장하지 않습니다.</p>'+
+      '<div class="dr-engines">'+links+'</div><div class="dr-targets">'+targets+'</div><span role="status" class="dr-copy-status"></span>',
+      '<p>관리자 도구 미연동 · 실제 색인 미확인</p>');
   }
 
   function history(days) {
@@ -167,7 +199,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       (days.length?select('date','점검일',days.map(d=>[d,d.slice(5).replace('-','.')]),selected):'')+
       '<button class="btn secondary" data-dr-open="latest">최신 기록</button>'+
       '<button class="btn primary" data-dr-csv '+(!catalog||!days.length?'disabled':'')+'>월별 CSV</button>';
-    let out='<div class="dr">'+heading('일일 검색 리포트','회사명 없이 검색했을 때 공식 주소가 나온 검색어 수를 비교합니다.','<div class="dr-tools">'+filter+'</div>');
+    let out='<div class="dr">'+heading('일일 검색 리포트','회사명을 뺀 검색어마다 웹 검색 결과를 최대 10건씩 확인합니다.','<div class="dr-tools">'+filter+'</div>');
     if (busy) out+='<p class="note">기록을 불러오는 중입니다.</p>';
     if (errors.length) out+='<p class="note">'+esc(errors.join(', '))+' 자료를 읽지 못했습니다. 이전에 불러온 기록만 표시될 수 있습니다.</p>';
     if (month()===monthNow() && !busy && !sites.every(id=>rows[today()]?.[id])) {
@@ -177,9 +209,9 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       return out+(busy?'':'<p class="note">이달의 점검 기록이 없습니다. 기록 월을 변경해 보세요.</p>')+'</div>';
     }
     out+='<div class="dr-cards">'+sites.map(id=>card(id,selected)).join('')+'</div>'+
-      '<p class="dr-help">사이트를 선택하면 아래에 검색어별 결과가 표시됩니다. 회사명을 넣은 대조 검색은 집계에서 제외합니다.</p>'+
-      details(active,selected)+history(days)+
-      '<div class="dr-method"><b>집계 기준</b><p>웹 검색 결과를 검색어별로 최대 10건씩 확인합니다. 공식 도메인과 www 주소만 집계합니다. 10건을 채우지 못하고 공식 주소도 찾지 못한 경우는 판정을 보류합니다. 전일 변화는 두 날짜 모두 10건을 확인한 검색어만 비교합니다.</p>'+
+      '<p class="dr-help">'+(active==='s2h'?'S2H는 한국어 검색어만 집계합니다. ':'')+'0%는 확인한 검색 결과에 공식 주소가 없었다는 뜻입니다. 색인 여부는 각 검색엔진의 관리 도구에서 확인할 수 있습니다.</p>'+
+      details(active,selected)+(active==='s2h'?indexTools():'')+history(days)+
+      '<div class="dr-method"><b>집계 기준</b><p>웹 검색 결과를 검색어별로 최대 10건씩 확인합니다. 공식 도메인과 www 주소만 집계하며 회사명이 들어간 대조 검색은 제외합니다. 10건을 채우지 못하고 공식 주소도 찾지 못한 경우는 판정을 보류합니다. 전일 변화는 두 날짜 모두 10건을 확인한 검색어만 비교합니다.</p>'+
       '<p>검색 순위, 검색엔진별 노출 수, 색인 수, 실제 방문자 수는 별도 지표입니다. AI 인용은 독립적으로 생성된 답변의 출처를 확인했을 때만 기록합니다. 표시 시간은 한국 시간입니다.</p></div>';
     return out+'</div>';
   }
@@ -189,7 +221,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     for (const d of within()) for (const id of sites) {
       const r=rows[d][id];
       if (!r) continue;
-      for (const q of queries(id,d)) data.push([d,r.time,catalog[id].name,langs[q.lang],q.control?'예':'아니요',q.q,q.n||'',status(q),q.url,q.legacy.join(' '),citation(q),q.cited||'',official(id,q.target),r.home,r.robots,r.sitemap,r.note]);
+      for (const q of queries(id,d)) data.push([d,r.time,catalog[id].name,langs[q.lang],q.control?'예':'아니요',q.q,q.n||'',status(q),q.url,q.legacy.join(' '),citation(q),q.cited||'',official(id,q.target),r.home,r.robots,r.sitemap,noteFor(id,d)]);
     }
     const cell=v=>'"'+String(v??'').replace(/^\s*[=+@\-\t\r]/,m=>"'"+m).replace(/"/g,'""')+'"';
     const file=new Blob(['\ufeff'+data.map(r=>r.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
@@ -217,10 +249,26 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       choose(selected);
     }
   });
-  document.addEventListener('click',e=>{
+  document.addEventListener('click',async e=>{
     const b=e.target.closest('button');
     if (!b) return;
     const d=b.dataset;
+    if (d.drCopy) {
+      const url=official('s2h',d.drCopy);
+      if (!url) return;
+      const feedback=document.querySelector('.dr-copy-status');
+      try {
+        await navigator.clipboard.writeText(url);
+        feedback.textContent='주소를 복사했습니다. '+url;
+      } catch {
+        const range=document.createRange();
+        range.selectNodeContents(b.previousElementSibling);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        feedback.textContent='선택된 주소를 직접 복사하세요.';
+      }
+      return;
+    }
     if (d.drOpen) {
       active=sites.includes(d.drOpen)?d.drOpen:active;
       language='all';

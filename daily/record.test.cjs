@@ -78,3 +78,31 @@ test('refuses damaged archives and simultaneous writes', t => {
   assert.equal(fs.readFileSync(file, 'utf8'), '{"2027-01-01":{}}');
   assert.equal(fs.readFileSync(file + '.tmp', 'utf8'), 'in use');
 });
+
+test('S2H keeps historic samples but rejects retired IDs in new input', t => {
+  const {dir, day, file, save, read} = fixture(t);
+  const catalog = require('./queries.json');
+  assert.deepEqual(Object.keys(catalog.s2h.keywords), ['q1','q2','q3','q4','q5','q6','q7','q10','q11','brand']);
+  assert(Object.values(catalog.s2h.keywords).every(k => k.lang === 'ko'));
+  assert.equal(catalog.terracle.keywords.q8.lang, 'zh');
+  const old = structuredClone(day);
+  old.s2h.results.q8 = {n:10, url:'https://s2hcorp.com/vendor-guide-en.html', citation:null};
+  old.s2h.results.q9 = {n:9, url:null, citation:null};
+  fs.writeFileSync(file, JSON.stringify({'2027-01-01': old}));
+  run(null, dir);
+  for (const time of ['16:00','08:00']) {
+    const retry = structuredClone(day);
+    retry.s2h.time = time;
+    retry.s2h.results.q1.url = 'https://s2hcorp.com/vendor-guide.html';
+    save(retry,'2027-01-01');
+    const results = read()['2027-01-01'].s2h.results;
+    assert.deepEqual(results.q8, old.s2h.results.q8);
+    assert.deepEqual(results.q9, old.s2h.results.q9);
+    assert.equal(results.q1.url, retry.s2h.results.q1.url);
+  }
+  assert.throws(()=>save(old,'2027-01-01'));
+  assert.throws(()=>save(old));
+  save(day);
+  assert.deepEqual(read()['2027-01-02'], day);
+  run(null, dir);
+});

@@ -24,7 +24,7 @@ function official(value, domain) {
   } catch { return false; }
 }
 
-function validate(data, month) {
+function validate(data, month, writing = false) {
   assert(isObject(data) && Object.keys(data).length, month);
   for (const [date, sites] of Object.entries(data)) {
     assert(/^\d{4}-\d\d-\d\d$/.test(date) && date.slice(0, 7) === month &&
@@ -41,7 +41,9 @@ function validate(data, month) {
         assert(status(row.home) && status(row.robots), key + ' HTTP');
         assert(row.sitemap === null || int(row.sitemap, 0, Number.MAX_SAFE_INTEGER), key + ' sitemap');
       }
-      fields(row.results, Object.keys(keywords).filter(id => !imported || id !== 'brand'), key + ' results');
+      // Preserve both original S2H samples in the archive only. New reports use active keys.
+      const retired = !writing && site === 's2h' && (imported || date === '2027-01-01') ? ['q8','q9'] : [];
+      fields(row.results, Object.keys(keywords).filter(id => !imported || id !== 'brand'), key + ' results', retired);
       for (const [id, r] of Object.entries(row.results)) {
         const label = key + ' ' + id;
         fields(r, imported ? ['n','url'] : ['n','url','citation'], label, site === 'terracle' ? ['legacy'] : []);
@@ -56,10 +58,11 @@ function validate(data, month) {
 
 function mergeSite(a, b) {
   const [old, latest] = a.time <= b.time ? [a, b] : [b, a];
-  const row = {...latest, results:{}};
+  const row = {...latest, results:{...a.results}};
   for (const key of ['home','robots','sitemap']) row[key] ??= old[key];
   let webUpdated = false;
-  for (const [id, r] of Object.entries(latest.results)) {
+  for (const id of Object.keys(b.results)) {
+    const r = latest.results[id];
     const prev = old.results[id];
     // Keep each web sample intact. A failed retry must not erase a hit.
     const useNew = r.n > 0 && r.n >= prev.n && (r.n === 10 || r.url || !prev.url);
@@ -81,7 +84,7 @@ function run(input, dir = __dirname, today = new Date().toLocaleDateString('sv-S
   fields(report, [today], '오늘 한국 날짜의 기록 한 건만 입력하세요.');
   assert(today > '2026-12-31', '이전 자료는 읽기 전용입니다.');
   const month = today.slice(0, 7);
-  validate(report, month);
+  validate(report, month, true);
   const file = path.join(dir, month + '.json');
   const tmp = file + '.tmp';
   const fd = fs.openSync(tmp, 'wx');
