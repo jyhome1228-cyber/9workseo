@@ -7,7 +7,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
   const priority = ['q1','q2'];
   const consoles = [
     ['구글 서치 콘솔','URL 검사','https://search.google.com/search-console/'],
-    ['네이버 서치어드바이저','문서 상태 확인','https://searchadvisor.naver.com/'],
+    ['네이버 서치어드바이저','사이트 진단·URL 검사','https://searchadvisor.naver.com/'],
     ['빙 웹마스터 도구','URL 검사','https://www.bing.com/webmasters/']
   ];
   const start = '2026-12';
