@@ -115,5 +115,80 @@
         "control": true
       }
     }
+  },
+  "aminter": {
+    "domain": "aminternational.co.kr",
+    "name": "AM INTERNATIONAL",
+    "keywords": {
+      "q1": {
+        "lang": "ko",
+        "q": "콘텐츠 커머스 유통사",
+        "target": "https://aminternational.co.kr/business-content.html"
+      },
+      "q2": {
+        "lang": "ko",
+        "q": "그리스 유기농 엑스트라버진 올리브오일",
+        "target": "https://aminternational.co.kr/product-askra-organic.html"
+      },
+      "q3": {
+        "lang": "ko",
+        "q": "브랜드 개발 판매 유통 파트너",
+        "target": "https://aminternational.co.kr/business-distribution.html"
+      },
+      "q4": {
+        "lang": "ko",
+        "q": "그리스 얼리하비스트 올리브오일 500ml",
+        "target": "https://aminternational.co.kr/product-askra-early-harvest.html"
+      },
+      "q5": {
+        "lang": "ko",
+        "q": "메가리티키 올리브오일",
+        "target": "https://aminternational.co.kr/product-askra-organic.html"
+      },
+      "q6": {
+        "lang": "ko",
+        "q": "엑스트라버진 올리브오일 식물성 캡슐",
+        "target": "https://aminternational.co.kr/product-olive.html"
+      },
+      "q7": {
+        "lang": "ko",
+        "q": "산양유 단백질 앰플",
+        "target": "https://aminternational.co.kr/product-odebell-goat.html"
+      },
+      "q8": {
+        "lang": "ko",
+        "q": "네롤리 토너 패드",
+        "target": "https://aminternational.co.kr/product-odebell-toner.html"
+      },
+      "q9": {
+        "lang": "ko",
+        "q": "피토 뮤신 리페어 크림",
+        "target": "https://aminternational.co.kr/product-odebell-cream.html"
+      },
+      "brand": {
+        "lang": "ko",
+        "q": "에이엠인터내셔널",
+        "target": "https://aminternational.co.kr/",
+        "control": true
+      },
+      "dailyhabit": {
+        "lang": "ko",
+        "q": "데일리해빗",
+        "target": "https://aminternational.co.kr/brand-daily-habit.html",
+        "control": true
+      },
+      "odebell": {
+        "lang": "ko",
+        "q": "오드벨",
+        "target": "https://aminternational.co.kr/brand-odebell.html",
+        "control": true
+      },
+      "askra": {
+        "lang": "ko",
+        "q": "아스크라 올리브오일",
+        "target": "https://aminternational.co.kr/products.html",
+        "control": true
+      }
+    }
   }
 }

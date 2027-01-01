@@ -153,6 +153,80 @@
       "home": 200,
       "robots": 200,
       "time": "11:55"
+    },
+    "aminter": {
+      "time": "20:13",
+      "home": 200,
+      "robots": 200,
+      "sitemap": 96,
+      "note": "설정 전 일반 검색어 9개와 회사·브랜드명 검색어 4개를 각 10건씩 확인했으나 공식 주소를 찾지 못했습니다. 공개 페이지 96개는 모두 열립니다. 검색엔진별 실제 색인 여부는 관리자 도구에서 확인해야 합니다.",
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q3": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q7": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q8": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q9": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "dailyhabit": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "odebell": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "askra": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        }
+      }
     }
   }
 }

@@ -106,3 +106,46 @@ test('S2H keeps historic samples but rejects retired IDs in new input', t => {
   assert.deepEqual(read()['2027-01-02'], day);
   run(null, dir);
 });
+
+test('AM can join Jan 1 without rewriting either previous site', t => {
+  const {dir, day, file, save, read} = fixture(t);
+  const {aminter, ...original} = day;
+  const catalog = require('./queries.json').aminter;
+  assert.equal(catalog.domain, 'aminternational.co.kr');
+  assert.ok(catalog.keywords.q1.target && catalog.keywords.q2.target);
+  assert.equal(Object.values(catalog.keywords).filter(q => !q.control).length, 9);
+  for (const id of ['brand','dailyhabit','odebell','askra']) assert.equal(catalog.keywords[id].control, true);
+  assert.ok(Object.values(catalog.keywords).every(q => q.lang === 'ko'));
+  original.s2h.results.q8 = {n:7, url:null, citation:null};
+  fs.writeFileSync(file, JSON.stringify({'2027-01-01':original}));
+  run(null, dir);
+  save({aminter}, '2027-01-01');
+  assert.deepEqual(read()['2027-01-01'], {...original, aminter});
+  run(null, dir);
+});
+
+test('AM rejects unrelated hosts and preserves prior hits during partial retries', t => {
+  const {day, save, read} = fixture(t);
+  const {aminter, ...others} = day;
+  assert.throws(() => save(others)); // A new day requires all active sites.
+  aminter.results.q1.url = 'https://aminternational.co.kr/';
+  aminter.results.q2.citation = 'https://www.aminternational.co.kr/';
+  save(day);
+  const retry = structuredClone(aminter);
+  retry.time = '18:23';
+  retry.results.q1 = {n:0,url:null,citation:null};
+  retry.results.q2 = {n:10,url:'https://aminternational.co.kr/',citation:null};
+  save({aminter:retry});
+  save(others);
+  const updated = read()['2027-01-02'];
+  assert.deepEqual(updated.aminter.results.q1, aminter.results.q1);
+  assert.equal(updated.aminter.results.q2.citation, aminter.results.q2.citation);
+  assert.equal(updated.aminter.results.q2.url, retry.results.q2.url);
+  assert.deepEqual(updated.s2h, day.s2h);
+  assert.deepEqual(updated.terracle, day.terracle);
+  retry.results.q2.url = 'https://aminternational.co.kr.example.org/';
+  assert.throws(() => save({aminter:retry}));
+  assert.throws(() => save({}));
+  assert.throws(() => save({unknown:aminter}));
+  assert.deepEqual(read()['2027-01-02'], updated);
+});

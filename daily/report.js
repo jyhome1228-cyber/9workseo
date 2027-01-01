@@ -1,8 +1,9 @@
 'use strict';
 
 function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDaily}) {
-  const sites = ['s2h', 'terracle'];
-  const domains = {s2h:'s2hcorp.com', terracle:'terracle.im'};
+  const domains = {s2h:'s2hcorp.com', terracle:'terracle.im', aminter:'aminternational.co.kr'};
+  const sites = Object.keys(domains);
+  const domestic = id => id === 's2h' || id === 'aminter';
   const langs = {ko:'한국어', en:'영어', zh:'중국어'};
   const priority = ['q1','q2'];
   const consoles = [
@@ -76,7 +77,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     const values=rows[d]?.[id]?.results;
     if (!values || !catalog) return [];
     const entries=Object.entries(catalog[id].keywords)
-      .filter(([key,k])=>(id!=='s2h' || k.lang==='ko') && (!k.control || Object.hasOwn(values,key)));
+      .filter(([key,k])=>(!domestic(id) || k.lang==='ko') && (!k.control || Object.hasOwn(values,key)));
     return entries.map(([key,k])=>{
       const r=values[key] || {};
       const n=Number.isInteger(r.n) && r.n>0 && r.n<=10 ? r.n : 0;
@@ -124,7 +125,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       const s=stats(id,d);
       return '<button class="dr-quick" data-dr-open="'+id+'"><strong>'+esc(catalog[id].name)+'</strong><span>'+esc(d)+(d!==today()?' · 최근 기록':'')+'</span><b>'+rate(s)+'</b></button>';
     }).join('');
-    return '<section class="panel dr-preview"><div><button class="text-btn" data-view="daily">일일 검색 리포트</button><small>회사명 없이 공식 주소를 찾은 검색어</small></div>'+(buttons||'<span>'+empty()+'</span>')+'</section>';
+    return '<section class="panel dr-preview"><div><button class="text-btn" data-view="daily">일일 검색 리포트</button><small>회사명·브랜드명 없이 공식 주소를 찾은 검색어</small></div>'+(buttons||'<span>'+(catalog&&!busy&&!errors.length?'아직 기록이 없습니다.':empty())+'</span>')+'</section>';
   }
 
   function card(id,d) {
@@ -139,16 +140,16 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     const unknown=s.list.length-s.valid;
     return '<button class="dr-card" data-dr-id="'+id+'" aria-pressed="'+open+'">'+
       '<span class="dr-row"><strong>'+name+'</strong><small>'+esc(d)+' · '+esc(record.time)+' KST</small></span>'+
-      '<span class="dr-count"><b>'+rate(s)+'</b> '+(s.percent==null?'':'<span>'+s.percent+'%</span>')+'<small>검색 표본 내 공식 주소 발견'+(unknown?' · 판정 보류 '+unknown+'개':'')+'</small></span>'+
+      '<span class="dr-count"><b>'+rate(s)+'</b> '+(s.percent==null?'':'<span>'+s.percent+'%</span>')+'<small>검색 표본 내 공식 주소 발견</small></span>'+
       '<span class="dr-meter"><i style="width:'+(s.percent||0)+'%"></i></span>'+
-      '<span class="dr-row"><span class="dr-langs">'+counts.join('')+'</span><small>'+s.change+'</small></span></button>';
+      '<span class="dr-row"><span class="dr-langs">'+counts.join('')+'</span><small>'+(unknown?'판정 보류 '+unknown+'개 · ':'')+s.change+'</small></span></button>';
   }
 
   function details(id,d) {
     const spec=catalog[id], record=rows[d][id], s=stats(id,d);
     if (!record) return '';
-    const filtered=queries(id,d).filter(q=>id==='s2h' || language==='all' || q.lang===language);
-    const controls=id==='s2h'?'':select('language','언어',[['all','전체'],...Object.entries(langs)],language);
+    const filtered=queries(id,d).filter(q=>domestic(id) || language==='all' || q.lang===language);
+    const controls=domestic(id)?'':select('language','언어',[['all','전체'],...Object.entries(langs)],language);
     const issue=s.list.filter(q=>q.legacy.length).length;
     const check='<div class="dr-tech"><span>홈 HTTP <b>'+show(record.home)+'</b></span><span>robots.txt HTTP <b>'+show(record.robots)+'</b></span><span>사이트맵 <b>'+show(record.sitemap,'개 URL')+'</b></span>'+(issue?'<span>이전 도메인 발견 <b>'+issue+'개 검색어</b></span>':'')+'</div>';
     const body='<p class="dr-note">'+esc(noteFor(id,d))+'</p>'+check+
@@ -157,8 +158,8 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
         const prior=s.prior.get(q.key);
         const diff=prior?.n===10 && q.n===10 && prior.hit!==null && q.hit!==null && prior.hit!==q.hit;
         const target=official(id,q.target);
-        const focus=id==='s2h' && priority.includes(q.key);
-        return '<div class="dr-line'+(focus?' dr-focus':'')+'"><div class="dr-query"><small>'+esc(q.control?'회사명 포함':focus?'핵심':langs[q.lang])+'</small><span>'+esc(q.q)+(target?' '+link(target,'목표 페이지'):'')+'</span></div>'+
+        const focus=domestic(id) && priority.includes(q.key);
+        return '<div class="dr-line'+(focus?' dr-focus':'')+'"><div class="dr-query"><small>'+esc(q.control?(q.key==='brand'?'회사명 포함':'브랜드 포함'):focus?'핵심':langs[q.lang])+'</small><span>'+esc(q.q)+(target?' '+link(target,'목표 페이지'):'')+'</span></div>'+
           '<span class="dr-size">'+(q.n?q.n+'건':'—')+'</span><div class="dr-result"><b class="'+(q.hit?'dr-hit':q.hit===false?'dr-miss':'')+'">'+status(q)+'</b>'+
           (diff?'<em>'+(q.hit?'신규':'이탈')+'</em>':'')+
           (q.url?link(q.url,q.url.replace(/^https?:\/\/[^/]+/,'')):'')+
@@ -169,16 +170,19 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     return panel(spec.name+' 검색어별 결과',body,'<div class="dr-tools">'+controls+project+'</div>');
   }
 
-  function indexTools() {
-    const keywords=catalog.s2h.keywords;
-    const pages=[{q:'홈페이지',target:'https://s2hcorp.com/'},...priority.map(key=>keywords[key])];
+  function indexTools(id) {
+    const {name,domain,keywords}=catalog[id];
+    const pages=[{q:'홈페이지',target:'https://'+domain+'/'},...priority.map(key=>keywords[key])];
+    const seen=new Set();
     const links=consoles.map(([name,tool,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer"><strong>'+name+'</strong><small>로그인 후 '+tool+'</small></a>').join('');
     const targets=pages.map(q=>{
-      const url=official('s2h',q?.target);
-      return url?'<div><strong>'+esc(q.q)+'</strong>'+link(url,url)+'<button type="button" class="text-btn" data-dr-copy="'+esc(url)+'" aria-label="'+esc(q.q)+' 주소 복사">주소 복사</button></div>':'';
+      const url=official(id,q?.target);
+      if (!url || seen.has(url)) return '';
+      seen.add(url);
+      return '<div><strong>'+esc(q.q)+'</strong>'+link(url,url)+'<button type="button" class="text-btn" data-dr-copy="'+esc(url)+'" aria-label="'+esc(q.q)+' 주소 복사">주소 복사</button></div>';
     }).join('');
-    return panel('S2H 검색엔진별 색인 확인',
-      '<p class="dr-note">아래 도구에 로그인해 s2hcorp.com을 선택하고 검사할 주소를 입력하세요. 각 도구의 색인 결과는 이 공개 화면에 저장하지 않습니다.</p>'+
+    return panel(name+' 검색엔진별 색인 확인',
+      '<p class="dr-note">아래 도구에 로그인해 '+esc(domain)+' 사이트를 선택하고 검사할 주소를 입력하세요. 각 도구의 색인 결과는 이 공개 화면에 저장하지 않습니다.</p>'+
       '<div class="dr-engines">'+links+'</div><div class="dr-targets">'+targets+'</div><span role="status" class="dr-copy-status"></span>',
       '<p>관리자 도구 미연동 · 실제 색인 미확인</p>');
   }
@@ -190,7 +194,8 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
         const s=stats(id,d);
         return '<span><b>'+rate(s)+'</b><i class="dr-meter"><i style="width:'+(s.percent||0)+'%"></i></i></span>';
       }).join('')+'</button>').join('');
-    return panel('날짜별 기록','<div class="dr-day dr-label"><span>점검일</span><span>S2H</span><span>테라클</span></div>'+lines, '<p>날짜를 선택하면 해당 일자의 결과가 열립니다.</p>');
+    const labels=sites.map(id=>id==='aminter'?'<span>AM<span class="dr-expanded">&nbsp;INTERNATIONAL</span></span>':'<span>'+esc(catalog[id].name)+'</span>').join('');
+    return panel('날짜별 기록','<div class="dr-day dr-label"><span>점검일</span>'+labels+'</div>'+lines, '<p>날짜를 선택하면 해당 일자의 결과가 열립니다.</p>');
   }
   function page() {
     const days=within(), options=[];
@@ -199,7 +204,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       (days.length?select('date','점검일',days.map(d=>[d,d.slice(5).replace('-','.')]),selected):'')+
       '<button class="btn secondary" data-dr-open="latest">최신 기록</button>'+
       '<button class="btn primary" data-dr-csv '+(!catalog||!days.length?'disabled':'')+'>월별 CSV</button>';
-    let out='<div class="dr">'+heading('일일 검색 리포트','회사명을 뺀 검색어마다 웹 검색 결과를 최대 10건씩 확인합니다.','<div class="dr-tools">'+filter+'</div>');
+    let out='<div class="dr">'+heading('일일 검색 리포트','회사명과 브랜드명을 뺀 검색어마다 웹 검색 결과를 최대 10건씩 확인합니다.','<div class="dr-tools">'+filter+'</div>');
     if (busy) out+='<p class="note">기록을 불러오는 중입니다.</p>';
     if (errors.length) out+='<p class="note">'+esc(errors.join(', '))+' 자료를 읽지 못했습니다. 이전에 불러온 기록만 표시될 수 있습니다.</p>';
     if (month()===monthNow() && !busy && !sites.every(id=>rows[today()]?.[id])) {
@@ -209,15 +214,15 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
       return out+(busy?'':'<p class="note">이달의 점검 기록이 없습니다. 기록 월을 변경해 보세요.</p>')+'</div>';
     }
     out+='<div class="dr-cards">'+sites.map(id=>card(id,selected)).join('')+'</div>'+
-      '<p class="dr-help">'+(active==='s2h'?'S2H는 한국어 검색어만 집계합니다. ':'')+'0%는 확인한 검색 결과에 공식 주소가 없었다는 뜻입니다. 색인 여부는 각 검색엔진의 관리 도구에서 확인할 수 있습니다.</p>'+
-      details(active,selected)+(active==='s2h'?indexTools():'')+history(days)+
-      '<div class="dr-method"><b>집계 기준</b><p>웹 검색 결과를 검색어별로 최대 10건씩 확인합니다. 공식 도메인과 www 주소만 집계하며 회사명이 들어간 대조 검색은 제외합니다. 10건을 채우지 못하고 공식 주소도 찾지 못한 경우는 판정을 보류합니다. 전일 변화는 두 날짜 모두 10건을 확인한 검색어만 비교합니다.</p>'+
+      '<p class="dr-help">'+(domestic(active)?'선택한 사이트는 한국어 검색어만 집계합니다. ':'')+'0%는 확인한 검색 결과에 공식 주소가 없었다는 뜻입니다. 색인 여부는 각 검색엔진의 관리 도구에서 확인할 수 있습니다.</p>'+
+      details(active,selected)+(domestic(active)?indexTools(active):'')+history(days)+
+      '<div class="dr-method"><b>집계 기준</b><p>웹 검색 결과를 검색어별로 최대 10건씩 확인합니다. 공식 도메인과 www 주소만 집계하며 회사명이나 브랜드명이 들어간 대조 검색은 제외합니다. 10건을 채우지 못하고 공식 주소도 찾지 못한 경우는 판정을 보류합니다. 전일 변화는 두 날짜 모두 10건을 확인한 검색어만 비교합니다.</p>'+
       '<p>검색 순위, 검색엔진별 노출 수, 색인 수, 실제 방문자 수는 별도 지표입니다. AI 인용은 독립적으로 생성된 답변의 출처를 확인했을 때만 기록합니다. 표시 시간은 한국 시간입니다.</p></div>';
     return out+'</div>';
   }
 
   function csv() {
-    const data=[['점검일','한국 시각','사이트','언어','회사명 포함','검색어','검색 결과 수','공식 주소 발견','발견 주소','이전 도메인','AI 인용','AI 인용 주소','목표 페이지','홈 HTTP','robots HTTP','사이트맵 URL 수','점검 요약']];
+    const data=[['점검일','한국 시각','사이트','언어','회사명·브랜드명 포함','검색어','검색 결과 수','공식 주소 발견','발견 주소','이전 도메인','AI 인용','AI 인용 주소','목표 페이지','홈 HTTP','robots HTTP','사이트맵 URL 수','점검 요약']];
     for (const d of within()) for (const id of sites) {
       const r=rows[d][id];
       if (!r) continue;
@@ -254,7 +259,7 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     if (!b) return;
     const d=b.dataset;
     if (d.drCopy) {
-      const url=official('s2h',d.drCopy);
+      const url=official(active,d.drCopy);
       if (!url) return;
       const feedback=document.querySelector('.dr-copy-status');
       try {

@@ -30,7 +30,15 @@ function validate(data, month, writing = false) {
     assert(/^\d{4}-\d\d-\d\d$/.test(date) && date.slice(0, 7) === month &&
       new Date(date).toISOString().slice(0, 10) === date, month + ' 날짜 오류');
     const imported = date === '2026-12-31';
-    fields(sites, imported ? ['s2h'] : Object.keys(queries), date);
+    // On Jan 1 the first report predates AM. Accept partial retries on input,
+    // but only persist a complete day after merging the existing measurements.
+    const siteIds = Object.keys(queries);
+    if (imported) fields(sites, ['s2h'], date);
+    else if (writing) {
+      fields(sites, [], date, siteIds);
+      assert(Object.keys(sites).length, date + ' 측정 사이트 없음');
+    } else if (date === '2027-01-01') fields(sites, ['s2h','terracle'], date, ['aminter']);
+    else fields(sites, siteIds, date);
     for (const [site, row] of Object.entries(sites)) {
       const key = date + ' ' + site;
       const {domain, keywords} = queries[site];
@@ -93,8 +101,10 @@ function run(input, dir = __dirname, today = new Date().toLocaleDateString('sv-S
     const exists = fs.existsSync(file);
     const data = exists ? read(file) : {};
     if (exists) validate(data, month);
-    const day = report[today];
-    if (data[today]) for (const id of Object.keys(queries)) day[id] = mergeSite(data[today][id], day[id]);
+    const day = data[today] || {};
+    for (const [id, next] of Object.entries(report[today])) {
+      day[id] = day[id] ? mergeSite(day[id], next) : next;
+    }
     data[today] = day;
     validate(data, month);
     const output = JSON.stringify(Object.fromEntries(Object.keys(data).sort().reverse().map(k => [k, data[k]])), null, 2) + '\n';
