@@ -172,10 +172,13 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
 
   function indexTools(id) {
     const {name,domain,keywords}=catalog[id];
-    const pages=[{q:'홈페이지',target:'https://'+domain+'/'},...priority.map(key=>keywords[key])];
+    const root='https://'+domain+'/';
+    const pages=[{q:'홈페이지',target:root},...priority.map(key=>keywords[key])];
+    if (id==='aminter') pages.push(keywords.q4);
+    const files=[{q:'사이트맵',target:root+'sitemap.xml'},{q:'네이버 RSS',target:root+'rss.xml'}];
     const seen=new Set();
     const links=consoles.map(([name,tool,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer"><strong>'+name+'</strong><small>로그인 후 '+tool+'</small></a>').join('');
-    const targets=pages.map(q=>{
+    const addresses=list=>list.map(q=>{
       const url=official(id,q?.target);
       if (!url || seen.has(url)) return '';
       seen.add(url);
@@ -183,7 +186,10 @@ function createDailyReports({esc, heading, panel, render, navigate, siteBy, isDa
     }).join('');
     return panel(name+' 검색엔진별 색인 확인',
       '<p class="dr-note">아래 도구에 로그인해 '+esc(domain)+' 사이트를 선택하고 검사할 주소를 입력하세요. 각 도구의 색인 결과는 이 공개 화면에 저장하지 않습니다.</p>'+
-      '<div class="dr-engines">'+links+'</div><div class="dr-targets">'+targets+'</div><span role="status" class="dr-copy-status"></span>',
+      '<div class="dr-engines">'+links+'</div>'+
+      '<h3 class="dr-tool-label">검사할 페이지</h3><div class="dr-addresses dr-targets">'+addresses(pages)+'</div>'+
+      '<h3 class="dr-tool-label">제출용 주소</h3><p class="dr-file-note">관리자 도구에서 주소를 직접 제출하세요. 복사만으로는 제출되지 않습니다.</p>'+
+      '<div class="dr-addresses dr-submissions">'+addresses(files)+'</div><span role="status" class="dr-copy-status"></span>',
       '<p>관리자 도구 미연동 · 실제 색인 미확인</p>');
   }
 
