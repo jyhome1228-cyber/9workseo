@@ -1,0 +1,158 @@
+{
+  "2027-01-01": {
+    "s2h": {
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q3": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q7": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q8": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q9": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q10": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q11": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        }
+      },
+      "note": "개선 전 검색에서 공식 주소를 찾지 못했습니다. 이후 한·영·중 벤더 및 소싱 가이드 6개를 배포하고 IndexNow 접수를 확인했습니다. 다음 점검에서 두 핵심 검색어의 변화를 확인합니다.",
+      "sitemap": 106,
+      "home": 200,
+      "robots": 200,
+      "time": "12:01"
+    },
+    "terracle": {
+      "results": {
+        "q1": {
+          "n": 10,
+          "url": "https://terracle.im/about.html",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        },
+        "q2": {
+          "n": 10,
+          "url": "https://terracle.im/about.html",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        },
+        "q3": {
+          "n": 10,
+          "url": "https://terracle.im/about.html",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        },
+        "q4": {
+          "n": 10,
+          "url": null,
+          "citation": null
+        },
+        "q5": {
+          "n": 10,
+          "url": "https://terracle.im/en/",
+          "citation": null
+        },
+        "q6": {
+          "n": 10,
+          "url": "https://terracle.im/en/",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        },
+        "q7": {
+          "n": 10,
+          "url": "https://terracle.im/en-recruit.html",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        },
+        "q8": {
+          "n": 10,
+          "url": "https://terracle.im/zh/",
+          "legacy": [
+            "cn.terracle.im"
+          ],
+          "citation": null
+        },
+        "q9": {
+          "n": 10,
+          "url": "https://terracle.im/zh/",
+          "citation": null
+        },
+        "q10": {
+          "n": 10,
+          "url": "https://terracle.im/zh-recruit.html",
+          "citation": null
+        },
+        "brand": {
+          "n": 10,
+          "url": "https://terracle.im/contact.html",
+          "legacy": [
+            "kr.terracle.im"
+          ],
+          "citation": null
+        }
+      },
+      "note": "폐의류·폐섬유·폐PET 검색에 모두 노출됐습니다. 국내 ESG 협력기업 추천 검색에서는 공식 주소가 보이지 않았습니다. 이전 하위 도메인도 함께 노출됩니다.",
+      "sitemap": 93,
+      "home": 200,
+      "robots": 200,
+      "time": "11:55"
+    }
+  }
+}

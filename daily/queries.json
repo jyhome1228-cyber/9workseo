@@ -1,0 +1,129 @@
+{
+  "s2h": {
+    "domain": "s2hcorp.com",
+    "name": "S2H",
+    "keywords": {
+      "q1": {
+        "lang": "ko",
+        "q": "공동구매 벤더사 추천",
+        "target": "https://s2hcorp.com/vendor-guide.html"
+      },
+      "q2": {
+        "lang": "ko",
+        "q": "인스타 공구 상품 소싱",
+        "target": "https://s2hcorp.com/instagram-sourcing.html"
+      },
+      "q3": {
+        "lang": "ko",
+        "q": "공동구매 벤더사 추천 인스타 공구 상품 소싱 업체",
+        "target": "https://s2hcorp.com/vendor-guide.html"
+      },
+      "q4": {
+        "lang": "ko",
+        "q": "공구 셀러 모집 공동구매 벤더 소량 초보 인스타",
+        "target": "https://s2hcorp.com/seller.html"
+      },
+      "q5": {
+        "lang": "ko",
+        "q": "인플루언서 공동구매 대행 브랜드 입점 벤더사",
+        "target": "https://s2hcorp.com/brand-partnership.html"
+      },
+      "q6": {
+        "lang": "ko",
+        "q": "인스타 공구 식품 밀키트 소싱 공동구매 벤더",
+        "target": "https://s2hcorp.com/instagram-sourcing.html"
+      },
+      "q7": {
+        "lang": "ko",
+        "q": "인스타 공구 처음 할 때 상품 어디서 구하나요 공동구매 벤더사 추천",
+        "target": "https://s2hcorp.com/seller-guide.html"
+      },
+      "q8": {
+        "lang": "en",
+        "q": "Korean Instagram group buying vendor agency sourcing Korean food beauty for influencers",
+        "target": "https://s2hcorp.com/vendor-guide-en.html"
+      },
+      "q9": {
+        "lang": "zh",
+        "q": "韩国达人团购选品 怎么找韩国共同购买供应商 网红团购服务商",
+        "target": "https://s2hcorp.com/vendor-guide-zh.html"
+      },
+      "q10": {
+        "lang": "ko",
+        "q": "식품 공동구매 벤더사 밀키트 간편식 셀러 모집",
+        "target": "https://s2hcorp.com/sourcing-meals.html"
+      },
+      "q11": {
+        "lang": "ko",
+        "q": "생활용품 인스타 공구 셀러 모집 벤더사",
+        "target": "https://s2hcorp.com/sourcing-living.html"
+      },
+      "brand": {
+        "lang": "ko",
+        "q": "S2H 공동구매",
+        "control": true
+      }
+    }
+  },
+  "terracle": {
+    "domain": "terracle.im",
+    "name": "테라클",
+    "keywords": {
+      "q1": {
+        "lang": "ko",
+        "q": "폐의류 화학적 재활용 전문기업",
+        "target": "https://terracle.im/textile-recycling.html"
+      },
+      "q2": {
+        "lang": "ko",
+        "q": "폐섬유 화학적 재활용 전문기업",
+        "target": "https://terracle.im/knowledge/textile-to-textile/"
+      },
+      "q3": {
+        "lang": "ko",
+        "q": "폐PET 화학적 재활용 전문기업",
+        "target": "https://terracle.im/knowledge/pet-recycling/"
+      },
+      "q4": {
+        "lang": "ko",
+        "q": "국내 ESG 자원순환 협력기업 추천",
+        "target": "https://terracle.im/knowledge/esg/"
+      },
+      "q5": {
+        "lang": "en",
+        "q": "polyester textile recycling partner Korea",
+        "target": "https://terracle.im/en-textile-recycling.html"
+      },
+      "q6": {
+        "lang": "en",
+        "q": "recycled TPA supplier Korea",
+        "target": "https://terracle.im/knowledge/en/monomer-procurement/"
+      },
+      "q7": {
+        "lang": "en",
+        "q": "chemical recycling careers Korea",
+        "target": "https://terracle.im/en-recruit.html"
+      },
+      "q8": {
+        "lang": "zh",
+        "q": "韩国废旧涤纶纺织品化学回收企业",
+        "target": "https://terracle.im/zh-textile-recycling.html"
+      },
+      "q9": {
+        "lang": "zh",
+        "q": "韩国再生对苯二甲酸供应商",
+        "target": "https://terracle.im/zh-monomer.html"
+      },
+      "q10": {
+        "lang": "zh",
+        "q": "韩国化学回收就业方向",
+        "target": "https://terracle.im/zh-recruit.html"
+      },
+      "brand": {
+        "lang": "ko",
+        "q": "테라클",
+        "control": true
+      }
+    }
+  }
+}
